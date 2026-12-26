@@ -1,0 +1,225 @@
+{
+  "schema": "morse-wave.schematic-truth.v1",
+  "projectName": "morse-wave-mini",
+  "units": "10 mil for JLCEDA schematic geometry",
+  "sourceDocuments": [
+    "docs/design_spec.md",
+    "docs/bom_draft.csv",
+    "docs/handoff/jlc_sch_api_ref.txt"
+  ],
+  "procurement": {
+    "physicalComponentCount": 9,
+    "uniqueLcscCount": 8,
+    "testPointCount": 5,
+    "testPointsExcludedFromBom": true
+  },
+  "safetyText": "NO BAT ON 3V3 (Remove CR1632 before connecting ST-Link 3.3V!)",
+  "components": {
+    "U1": {
+      "Designator": "U1",
+      "LCSC": "C5292059",
+      "MPN": "PY32F002AF15P6TU",
+      "Package": "TSSOP-20",
+      "AddIntoBom": true,
+      "zone": "MCU_CORE",
+      "pinoutEvidence": "Phase 1 datasheet pin table verified",
+      "pins": {
+        "1": {"name": "VSS", "function": "GND"},
+        "2": {"name": "PA13-SWDIO", "function": "SWDIO"},
+        "3": {"name": "PA14-SWCLK", "function": "SWCLK"},
+        "4": {"name": "PB3", "function": "NO_CONNECT"},
+        "5": {"name": "PB6/PF4-BOOT0", "function": "NO_CONNECT"},
+        "6": {"name": "PA6", "function": "NO_CONNECT"},
+        "7": {"name": "PA5", "function": "NO_CONNECT"},
+        "8": {"name": "PF0", "function": "NO_CONNECT"},
+        "9": {"name": "PF1", "function": "NO_CONNECT"},
+        "10": {"name": "PF2-NRST", "function": "NRST"},
+        "11": {"name": "PA0", "function": "BZ_A"},
+        "12": {"name": "PA1", "function": "BZ_B_MCU"},
+        "13": {"name": "PA2", "function": "KEY"},
+        "14": {"name": "PA3", "function": "LED_CTRL"},
+        "15": {"name": "PA4", "function": "NO_CONNECT"},
+        "16": {"name": "PA7", "function": "NO_CONNECT"},
+        "17": {"name": "PB0", "function": "NO_CONNECT"},
+        "18": {"name": "PB2", "function": "NO_CONNECT"},
+        "19": {"name": "PB1", "function": "NO_CONNECT"},
+        "20": {"name": "VCC", "function": "VCC"}
+      }
+    },
+    "BZ1": {
+      "Designator": "BZ1",
+      "LCSC": "C391037",
+      "MPN": "FUET-1230",
+      "Package": "SMD,12x12mm",
+      "AddIntoBom": true,
+      "zone": "BTL_PIEZO",
+      "pinoutEvidence": "Two-terminal passive piezo; no polarity claimed",
+      "pins": {
+        "1": {"name": "BZ_A", "function": "BZ_A"},
+        "2": {"name": "BZ_B", "function": "BZ_B"}
+      }
+    },
+    "BT1": {
+      "Designator": "BT1",
+      "LCSC": "C2902337",
+      "MPN": "MY-1632-03",
+      "Package": "CR1632 Holder",
+      "AddIntoBom": true,
+      "zone": "POWER_BATTERY",
+      "pinoutEvidence": "Expected library numbering 1=positive, 2=negative; runtime pinName polarity check is mandatory",
+      "pins": {
+        "1": {"name": "BAT_POS", "function": "VCC", "acceptedPinNames": ["+", "POS", "P", "BAT+", "VCC", "TERMINAL+"]},
+        "2": {"name": "BAT_NEG", "function": "GND", "acceptedPinNames": ["-", "NEG", "N", "BAT-", "VSS", "TERMINAL-"]}
+      }
+    },
+    "SW1": {
+      "Designator": "SW1",
+      "LCSC": "C2681476",
+      "MPN": "TS3425BA",
+      "Package": "SMD-4P,4.2x3.2mm",
+      "AddIntoBom": true,
+      "zone": "KEY_LED",
+      "pinoutEvidence": "Manufacturer drawing: pins 1-2 common, pins 3-4 common; press joins the two sides",
+      "internalGroups": [["1", "2"], ["3", "4"]],
+      "pins": {
+        "1": {"name": "KEY_A1", "function": "KEY"},
+        "2": {"name": "KEY_A2", "function": "KEY"},
+        "3": {"name": "KEY_B1", "function": "GND"},
+        "4": {"name": "KEY_B2", "function": "GND"}
+      }
+    },
+    "D1": {
+      "Designator": "D1",
+      "LCSC": "C2296",
+      "MPN": "KT-0805Y",
+      "Package": "0805",
+      "AddIntoBom": true,
+      "zone": "KEY_LED",
+      "pinoutEvidence": "Expected library numbering 1=anode, 2=cathode; runtime pinName polarity check is mandatory",
+      "pins": {
+        "1": {"name": "A", "function": "LED_A", "acceptedPinNames": ["A", "ANODE", "+", "LED_A"]},
+        "2": {"name": "K", "function": "GND", "acceptedPinNames": ["K", "C", "CATHODE", "-", "LED_K"]}
+      }
+    },
+    "R1": {
+      "Designator": "R1",
+      "LCSC": "C17710",
+      "MPN": "0805W8F4700T5E",
+      "Package": "0805",
+      "AddIntoBom": true,
+      "zone": "KEY_LED",
+      "pins": {
+        "1": {"name": "LED_CTRL", "function": "LED_CTRL"},
+        "2": {"name": "LED_A", "function": "LED_A"}
+      }
+    },
+    "R2": {
+      "Designator": "R2",
+      "LCSC": "C17710",
+      "MPN": "0805W8F4700T5E",
+      "Package": "0805",
+      "AddIntoBom": true,
+      "zone": "BTL_PIEZO",
+      "pins": {
+        "1": {"name": "BZ_B_MCU", "function": "BZ_B_MCU"},
+        "2": {"name": "BZ_B", "function": "BZ_B"}
+      }
+    },
+    "C1": {
+      "Designator": "C1",
+      "LCSC": "C49678",
+      "MPN": "CC0805KRX7R9BB104",
+      "Package": "0805",
+      "AddIntoBom": true,
+      "zone": "POWER_BATTERY",
+      "pins": {
+        "1": {"name": "VCC", "function": "VCC"},
+        "2": {"name": "GND", "function": "GND"}
+      }
+    },
+    "C2": {
+      "Designator": "C2",
+      "LCSC": "C15850",
+      "MPN": "CL21A106KAYNNNE",
+      "Package": "0805",
+      "AddIntoBom": true,
+      "zone": "POWER_BATTERY",
+      "pins": {
+        "1": {"name": "VCC", "function": "VCC"},
+        "2": {"name": "GND", "function": "GND"}
+      }
+    },
+    "TP1": {
+      "Designator": "TP1",
+      "LCSC": null,
+      "MPN": "1-pin TestPoint selected at runtime",
+      "Package": "single-pad test point; 1.2x1.5mm target in Phase 4",
+      "AddIntoBom": false,
+      "zone": "SWD_DEBUG",
+      "pins": {"1": {"name": "VCC", "function": "VCC"}}
+    },
+    "TP2": {
+      "Designator": "TP2",
+      "LCSC": null,
+      "MPN": "1-pin TestPoint selected at runtime",
+      "Package": "single-pad test point; 1.2x1.5mm target in Phase 4",
+      "AddIntoBom": false,
+      "zone": "SWD_DEBUG",
+      "pins": {"1": {"name": "GND", "function": "GND"}}
+    },
+    "TP3": {
+      "Designator": "TP3",
+      "LCSC": null,
+      "MPN": "1-pin TestPoint selected at runtime",
+      "Package": "single-pad test point; 1.2x1.5mm target in Phase 4",
+      "AddIntoBom": false,
+      "zone": "SWD_DEBUG",
+      "pins": {"1": {"name": "SWDIO", "function": "SWDIO"}}
+    },
+    "TP4": {
+      "Designator": "TP4",
+      "LCSC": null,
+      "MPN": "1-pin TestPoint selected at runtime",
+      "Package": "single-pad test point; 1.2x1.5mm target in Phase 4",
+      "AddIntoBom": false,
+      "zone": "SWD_DEBUG",
+      "pins": {"1": {"name": "SWCLK", "function": "SWCLK"}}
+    },
+    "TP5": {
+      "Designator": "TP5",
+      "LCSC": null,
+      "MPN": "1-pin TestPoint selected at runtime",
+      "Package": "single-pad test point; 1.2x1.5mm target in Phase 4",
+      "AddIntoBom": false,
+      "zone": "SWD_DEBUG",
+      "pins": {"1": {"name": "NRST", "function": "NRST"}}
+    }
+  },
+  "networks": {
+    "VCC": ["BT1.1", "C1.1", "C2.1", "U1.20", "TP1.1"],
+    "GND": ["BT1.2", "C1.2", "C2.2", "U1.1", "SW1.3", "SW1.4", "D1.2", "TP2.1"],
+    "BZ_A": ["U1.11", "BZ1.1"],
+    "BZ_B_MCU": ["U1.12", "R2.1"],
+    "BZ_B": ["R2.2", "BZ1.2"],
+    "KEY": ["U1.13", "SW1.1", "SW1.2"],
+    "LED_CTRL": ["U1.14", "R1.1"],
+    "LED_A": ["R1.2", "D1.1"],
+    "SWDIO": ["U1.2", "TP3.1"],
+    "SWCLK": ["U1.3", "TP4.1"],
+    "NRST": ["U1.10", "TP5.1"]
+  },
+  "noConnect": [
+    "U1.4", "U1.5", "U1.6", "U1.7", "U1.8", "U1.9",
+    "U1.15", "U1.16", "U1.17", "U1.18", "U1.19"
+  ],
+  "runtimeRules": {
+    "readPinGeometryAfterPlacement": true,
+    "rejectMissingOrExtraLibraryPins": true,
+    "rejectAmbiguousBatteryOrLedPolarity": true,
+    "rejectNonTargetOpenProject": true,
+    "rejectNonEmptyTargetSchematic": true,
+    "requireSourceResultOk": true,
+    "waitForPersistReady": true,
+    "waitForAllDocsConsistent": true
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "boundary": "This report proves local/static/parser checks only. Real JLCEDA build, ERC, netlist, BOM and preview remain pending Codex CLI execution.",
+  "errors": [],
+  "negativeMutationTests": {
+    "floating_warning_must_fail": {
+      "detected": [
+        "erc[0] floating/dangling warning: {'type': 'warn', 'rule': 'CHECKFLOATPIN', 'message': 'synthetic floating pin'}"
+      ],
+      "pass": true
+    },
+    "unknown_pin_schema_must_fail_with_path": {
+      "detected": [
+        "netlist schema/parse failure: $netlist.components[0].pins[0]: none of ['num', 'number', 'padnumber', 'pin', 'pinnum', 'pinnumber'] exists; available keys=['mystery']"
+      ],
+      "pass": true
+    },
+    "wrong_lcsc_must_fail": {
+      "detected": [
+        "placed component identity mismatches: [{'designator': 'U1', 'expectedLCSC': 'C5292059', 'actualLCSC': 'C0', 'expectedAddIntoBom': True, 'actualAddIntoBom': True}]"
+      ],
+      "pass": true
+    },
+    "wrong_net_must_fail": {
+      "detected": [
+        "net GND: expected=['BT1.2', 'C1.2', 'C2.2', 'D1.2', 'SW1.3', 'SW1.4', 'TP2.1', 'U1.1'] actual=['BT1.2', 'C1.2', 'C2.2', 'D1.2', 'SW1.3', 'SW1.4', 'TP2.1', 'U1.1', 'U1.13']",
+        "net KEY: expected=['SW1.1', 'SW1.2', 'U1.13'] actual=['SW1.1', 'SW1.2']"
+      ],
+      "pass": true
+    }
+  },
+  "pass": true,
+  "realEdaExecuted": false,
+  "realErcObtained": false,
+  "schema": "morse-wave.schematic-static-qa-report.v1",
+  "staticTruthAndJavaScript": {
+    "checks": {
+      "all_43_pins_covered_once": {
+        "detail": {
+          "extra": [],
+          "missing": []
+        },
+        "pass": true
+      },
+      "all_network_endpoints_valid": {
+        "detail": [],
+        "pass": true
+      },
+      "bom_designators_match_spec": {
+        "detail": {
+          "frozenBom": [
+            "BT1",
+            "BZ1",
+            "C1",
+            "C2",
+            "D1",
+            "R1",
+            "R2",
+            "SW1",
+            "U1"
+          ],
+          "specAddIntoBom": [
+            "BT1",
+            "BZ1",
+            "C1",
+            "C2",
+            "D1",
+            "R1",
+            "R2",
+            "SW1",
+            "U1"
+          ]
+        },
+        "pass": true
+      },
+      "bom_lcsc_mpn_match_spec": {
+        "detail": [],
+        "pass": true
+      },
+      "connected_pin_count_32": {
+        "detail": {
+          "count": 32,
+          "endpoints": [
+            "BT1.1",
+            "BT1.2",
+            "BZ1.1",
+            "BZ1.2",
+            "C1.1",
+            "C1.2",
+            "C2.1",
+            "C2.2",
+            "D1.1",
+            "D1.2",
+            "R1.1",
+            "R1.2",
+            "R2.1",
+            "R2.2",
+            "SW1.1",
+            "SW1.2",
+            "SW1.3",
+            "SW1.4",
+            "TP1.1",
+            "TP2.1",
+            "TP3.1",
+            "TP4.1",
+            "TP5.1",
+            "U1.1",
+            "U1.10",
+            "U1.11",
+            "U1.12",
+            "U1.13",
+            "U1.14",
+            "U1.2",
+            "U1.20",
+            "U1.3"
+          ]
+        },
+        "pass": true
+      },
+      "designator_keys_match_properties": {
+        "detail": [
+          "U1",
+          "BZ1",
+          "BT1",
+          "SW1",
+          "D1",
+          "R1",
+          "R2",
+          "C1",
+          "C2",
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4",
+          "TP5"
+        ],
+        "pass": true
+      },
+      "javascript_embedded_truth_exact": {
+        "detail": "exact JSON object match",
+        "pass": true
+      },
+      "network_count_11": {
+        "detail": 11,
+        "pass": true
+      },
+      "network_endpoint_functions_match": {
+        "detail": [],
+        "pass": true
+      },
+      "no_connect_count_11": {
+        "detail": 11,
+        "pass": true
+      },
+      "no_connect_functions": {
+        "detail": [],
+        "pass": true
+      },
+      "no_connect_not_nettted": {
+        "detail": [],
+        "pass": true
+      },
+      "no_duplicate_network_endpoint": {
+        "detail": [],
+        "pass": true
+      },
+      "no_order_or_git_mutation_tokens": {
+        "detail": [],
+        "pass": true
+      },
+      "no_unclassified_no_connect": {
+        "detail": [],
+        "pass": true
+      },
+      "node_syntax_check": {
+        "pass": true,
+        "returnCode": 0,
+        "run": true,
+        "stderr": "",
+        "stdout": ""
+      },
+      "pin_count_43": {
+        "detail": 43,
+        "pass": true
+      },
+      "procurement_9_components_8_lcsc": {
+        "detail": {
+          "physicalCount": 9,
+          "uniqueLCSC": [
+            "C15850",
+            "C17710",
+            "C2296",
+            "C2681476",
+            "C2902337",
+            "C391037",
+            "C49678",
+            "C5292059"
+          ]
+        },
+        "pass": true
+      },
+      "project_guard_precedes_create_and_open": {
+        "detail": {
+          "create": 20706,
+          "open": 21171,
+          "precheck": 20133
+        },
+        "pass": true
+      },
+      "required_real_api_calls_present": {
+        "detail": [],
+        "pass": true
+      },
+      "safety_text_exact": {
+        "detail": "NO BAT ON 3V3 (Remove CR1632 before connecting ST-Link 3.3V!)",
+        "pass": true
+      },
+      "swd_five_testpoints": {
+        "detail": {
+          "TP1": "VCC",
+          "TP2": "GND",
+          "TP3": "SWDIO",
+          "TP4": "SWCLK",
+          "TP5": "NRST"
+        },
+        "pass": true
+      },
+      "switch_internal_groups": {
+        "detail": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "3",
+            "4"
+          ]
+        ],
+        "pass": true
+      },
+      "testpoints_excluded_and_no_fake_lcsc": {
+        "detail": [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4",
+          "TP5"
+        ],
+        "pass": true
+      },
+      "unique_designators": {
+        "detail": 14,
+        "pass": true
+      }
+    },
+    "counts": {
+      "connectedPins": 32,
+      "networks": 11,
+      "noConnectPins": 11,
+      "pins": 43,
+      "procurementComponents": 9,
+      "schematicComponents": 14,
+      "testPointsExcludedFromBom": 5,
+      "uniqueLCSC": 8
+    },
+    "errors": [],
+    "pass": true
+  },
+  "status": "static_only/not_real_eda",
+  "syntheticPositiveTest": {
+    "bom": {
+      "componentCount": 9,
+      "designators": [
+        "BT1",
+        "BZ1",
+        "C1",
+        "C2",
+        "D1",
+        "R1",
+        "R2",
+        "SW1",
+        "U1"
+      ],
+      "errors": [],
+      "lcsc": [
+        "C15850",
+        "C17710",
+        "C2296",
+        "C2681476",
+        "C2902337",
+        "C391037",
+        "C49678",
+        "C5292059"
+      ],
+      "mpnColumnChecked": true,
+      "pass": true,
+      "uniqueLCSCCount": 8
+    },
+    "erc": {
+      "errorCount": 0,
+      "errors": [],
+      "fatalErrorCount": 0,
+      "floatingOrDanglingWarningCount": 0,
+      "nonFloatingWarnings": [],
+      "pass": true,
+      "warningCount": 0
+    },
+    "errors": [],
+    "netlist": {
+      "componentCount": 14,
+      "errors": [],
+      "networkCount": 11,
+      "networks": {
+        "BZ_A": [
+          "BZ1.1",
+          "U1.11"
+        ],
+        "BZ_B": [
+          "BZ1.2",
+          "R2.2"
+        ],
+        "BZ_B_MCU": [
+          "R2.1",
+          "U1.12"
+        ],
+        "GND": [
+          "BT1.2",
+          "C1.2",
+          "C2.2",
+          "D1.2",
+          "SW1.3",
+          "SW1.4",
+          "TP2.1",
+          "U1.1"
+        ],
+        "KEY": [
+          "SW1.1",
+          "SW1.2",
+          "U1.13"
+        ],
+        "LED_A": [
+          "D1.1",
+          "R1.2"
+        ],
+        "LED_CTRL": [
+          "R1.1",
+          "U1.14"
+        ],
+        "NRST": [
+          "TP5.1",
+          "U1.10"
+        ],
+        "SWCLK": [
+          "TP4.1",
+          "U1.3"
+        ],
+        "SWDIO": [
+          "TP3.1",
+          "U1.2"
+        ],
+        "VCC": [
+          "BT1.1",
+          "C1.1",
+          "C2.1",
+          "TP1.1",
+          "U1.20"
+        ]
+      },
+      "noConnectFlagCount": 11,
+      "pass": true,
+      "pinCount": 43
+    },
+    "pass": true,
+    "png": {
+      "bytes": 378,
+      "height": 16,
+      "pass": true,
+      "savedTo": "D:\\dsh work\\摩斯声波\\.phase3_work\\self_test_schematic_preview.png",
+      "sha256": "c594e763cbdf85fc5d50caa32a4daa1627fa52dbfdc8046a1c3d049db0f6fe61",
+      "width": 16
+    },
+    "summary": {
+      "bomPass": true,
+      "ercPass": true,
+      "errorCount": 0,
+      "netlistPass": true,
+      "pngPass": true
+    }
+  }
+}

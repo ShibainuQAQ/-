@@ -1,0 +1,893 @@
+{
+  "bom": {
+    "componentCount": 9,
+    "designators": [
+      "BT1",
+      "BZ1",
+      "C1",
+      "C2",
+      "D1",
+      "R1",
+      "R2",
+      "SW1",
+      "U1"
+    ],
+    "errors": [],
+    "lcsc": [
+      "C15850",
+      "C17710",
+      "C2296",
+      "C2681476",
+      "C2902337",
+      "C391037",
+      "C49678",
+      "C5292059"
+    ],
+    "mpnColumnChecked": true,
+    "pass": true,
+    "uniqueLCSCCount": 8
+  },
+  "erc": {
+    "errorCount": 0,
+    "errors": [],
+    "fatalErrorCount": 0,
+    "floatingOrDanglingWarningCount": 0,
+    "nonFloatingWarnings": [
+      {
+        "primitives": [
+          {
+            "name": "U1",
+            "primitiveId": "ac6bfe55a3f8f4ac",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ1",
+            "primitiveId": "ffc78a1e638bc02d",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BT1",
+            "primitiveId": "f48bb9f559d4ba5e",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SW1",
+            "primitiveId": "86432d26cb3efec5",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "D1",
+            "primitiveId": "97f1243112a63f00",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "R1",
+            "primitiveId": "3a00f51ea67f8e3c",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "R2",
+            "primitiveId": "7650172d7f37808e",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "C1",
+            "primitiveId": "f70d4a470726c1f2",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "C2",
+            "primitiveId": "427aa03a3f48c7e7",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "TP1",
+            "primitiveId": "e47b797d1cc4b582",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "TP2",
+            "primitiveId": "87d3b542490a65e7",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "TP3",
+            "primitiveId": "708ccdc0a7be2e1b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "TP4",
+            "primitiveId": "f75de8eb7de484b0",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "TP5",
+            "primitiveId": "d05e8e3ec115f1a8",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "2a0bf000e147263a",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "bc0f49a219e2c71b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "6a8b43d9c3abd911",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "4074c421ac9211fc",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "b5cb43acf9b53bdf",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "e28f2f086ba31f2e",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "e3292a50a92cf8a9",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "f3edc48c0838b067",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "69c214e52922c648",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "d6fa88a162330ea5",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "f519ad505e719110",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "d6fad88f40916c0b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "24a5aae9172e9b0c",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_A",
+            "primitiveId": "31a335d4846b03ea",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_A",
+            "primitiveId": "0ce409068d73bf2b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_B_MCU",
+            "primitiveId": "a0984be7710a78a2",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_B_MCU",
+            "primitiveId": "fa46662104aae503",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_B",
+            "primitiveId": "c2cf4a78ebfb0284",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_B",
+            "primitiveId": "832a795935185009",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "KEY",
+            "primitiveId": "ca23c5ab99a692d0",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "KEY",
+            "primitiveId": "a52ff8f96848ee4b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "KEY",
+            "primitiveId": "0ec9083cff462507",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_CTRL",
+            "primitiveId": "0354da54d3e4547b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_CTRL",
+            "primitiveId": "ab5c348414c650f4",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_A",
+            "primitiveId": "4f48545b77fd6c5d",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_A",
+            "primitiveId": "7c69685eeb386871",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SWDIO",
+            "primitiveId": "dbb8c5d060b6cc34",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SWDIO",
+            "primitiveId": "4448f1050b46d259",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SWCLK",
+            "primitiveId": "1cd94196068c701a",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SWCLK",
+            "primitiveId": "80ab592808fdc89b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "NRST",
+            "primitiveId": "862dca241bd397b8",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "NRST",
+            "primitiveId": "44557dbdbbf62ab6",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "OBJECTOUTSIDESHEET",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ1",
+            "primitiveId": "ffc78a1e638bc02d",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "SW1",
+            "primitiveId": "86432d26cb3efec5",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "D1",
+            "primitiveId": "97f1243112a63f00",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "R1",
+            "primitiveId": "3a00f51ea67f8e3c",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "C1",
+            "primitiveId": "f70d4a470726c1f2",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "C2",
+            "primitiveId": "427aa03a3f48c7e7",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "2a0bf000e147263a",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "bc0f49a219e2c71b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "VCC",
+            "primitiveId": "6a8b43d9c3abd911",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "e28f2f086ba31f2e",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "e3292a50a92cf8a9",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "f3edc48c0838b067",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "d6fa88a162330ea5",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "f519ad505e719110",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "GND",
+            "primitiveId": "d6fad88f40916c0b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_A",
+            "primitiveId": "0ce409068d73bf2b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "BZ_B",
+            "primitiveId": "832a795935185009",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "KEY",
+            "primitiveId": "a52ff8f96848ee4b",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "KEY",
+            "primitiveId": "0ec9083cff462507",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_CTRL",
+            "primitiveId": "ab5c348414c650f4",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_A",
+            "primitiveId": "4f48545b77fd6c5d",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      },
+      {
+        "primitives": [
+          {
+            "name": "LED_A",
+            "primitiveId": "7c69685eeb386871",
+            "sheet": "74d0e5e4acaaa77b"
+          }
+        ],
+        "rule": "NETOBJECTONGRID",
+        "type": "warn"
+      }
+    ],
+    "pass": true,
+    "warningCount": 68
+  },
+  "errors": [],
+  "inputResult": "D:\\dsh work\\摩斯声波\\hardware\\schematic_build_result.json",
+  "mode": "real_build_result_verification",
+  "netlist": {
+    "componentCount": 14,
+    "errors": [],
+    "networkCount": 11,
+    "networks": {
+      "BZ_A": [
+        "BZ1.1",
+        "U1.11"
+      ],
+      "BZ_B": [
+        "BZ1.2",
+        "R2.2"
+      ],
+      "BZ_B_MCU": [
+        "R2.1",
+        "U1.12"
+      ],
+      "GND": [
+        "BT1.2",
+        "C1.2",
+        "C2.2",
+        "D1.2",
+        "SW1.3",
+        "SW1.4",
+        "TP2.1",
+        "U1.1"
+      ],
+      "KEY": [
+        "SW1.1",
+        "SW1.2",
+        "U1.13"
+      ],
+      "LED_A": [
+        "D1.1",
+        "R1.2"
+      ],
+      "LED_CTRL": [
+        "R1.1",
+        "U1.14"
+      ],
+      "NRST": [
+        "TP5.1",
+        "U1.10"
+      ],
+      "SWCLK": [
+        "TP4.1",
+        "U1.3"
+      ],
+      "SWDIO": [
+        "TP3.1",
+        "U1.2"
+      ],
+      "VCC": [
+        "BT1.1",
+        "C1.1",
+        "C2.1",
+        "TP1.1",
+        "U1.20"
+      ]
+    },
+    "noConnectFlagCount": 0,
+    "pass": true,
+    "pinCount": 43
+  },
+  "note": "QA verdict applies to the supplied real build result; it is not a static/synthetic result.",
+  "pass": true,
+  "placedComponents": {
+    "componentCount": 14,
+    "designators": [
+      "BT1",
+      "BZ1",
+      "C1",
+      "C2",
+      "D1",
+      "R1",
+      "R2",
+      "SW1",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "TP5",
+      "U1"
+    ],
+    "identityMismatches": []
+  },
+  "png": {
+    "bytes": 853899,
+    "height": 1235,
+    "pass": true,
+    "savedTo": "output\\previews\\schematic_preview.png",
+    "sha256": "1877aaa852ad906e7c5e56c1ae2b699ea397230c2421294d9ea184654b56cd47",
+    "width": 2400
+  },
+  "schema": "morse-wave.schematic-qa-report.v1",
+  "summary": {
+    "bomPass": true,
+    "ercPass": true,
+    "errorCount": 0,
+    "netlistPass": true,
+    "pngPass": true
+  }
+}
