@@ -39,3 +39,7 @@ firmware/build/
 *.autosave
 *.lck
 ~$*
+
+# Local datasheet/drawing scratch caches
+.phase1_work/
+

@@ -1,0 +1,1757 @@
+{
+  "generated_at": "2026-12-26",
+  "source": "LCSC / jlcsearch + wmsc.lcsc.com product detail API via local lcsc skill",
+  "categories": {
+    "mcu_ultralowcost": [
+      {
+        "lcsc_code": "C5292060",
+        "lcsc_id": 5292060,
+        "mpn": "PY32F002AL15S6TU",
+        "manufacturer": "PUYA",
+        "package": "SOP-8",
+        "description": "1.7V~5.5V 12bit 20KB 24MHz ARM Cortex-M0 FLASH SOP-8 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 19149,
+        "price_usd": 0.2045,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2f52960731e735af83e5463168090872.pdf?productCode=C5292060",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1967
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1532
+          },
+          {
+            "min_qty": 200,
+            "price": 0.13
+          },
+          {
+            "min_qty": 500,
+            "price": 0.1068
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.0964
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0902
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C5292059",
+        "lcsc_id": 5292059,
+        "mpn": "PY32F002AF15P6TU",
+        "manufacturer": "PUYA",
+        "package": "TSSOP-20",
+        "description": "1.7V~5.5V 12bit 20KB 24MHz ARM Cortex-M0 FLASH TSSOP-20 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 27550,
+        "price_usd": 0.213,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/646f0fe3e3fe4f6c28abfb697254cfda.pdf?productCode=C5292059",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.215
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1675
+          },
+          {
+            "min_qty": 140,
+            "price": 0.1421
+          },
+          {
+            "min_qty": 490,
+            "price": 0.1167
+          },
+          {
+            "min_qty": 2520,
+            "price": 0.1054
+          },
+          {
+            "min_qty": 4970,
+            "price": 0.0986
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C49424671",
+        "lcsc_id": 49424671,
+        "mpn": "PY32F002BL15S7TU",
+        "manufacturer": "PUYA",
+        "package": "SOP-8",
+        "description": "SOP-8 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 5386,
+        "price_usd": 0.1563,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2e27a47167843b6c53e90436073b6c5c.pdf?productCode=C49424671",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1574
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1241
+          },
+          {
+            "min_qty": 200,
+            "price": 0.1098
+          },
+          {
+            "min_qty": 500,
+            "price": 0.092
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.0841
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0793
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C7469098",
+        "lcsc_id": 7469098,
+        "mpn": "PY32F002BF15P6TU",
+        "manufacturer": "PUYA",
+        "package": "TSSOP-20",
+        "description": "TSSOP-20 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 30793,
+        "price_usd": 0.1793,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/72a49659349b330c454209d91860733a.pdf?productCode=C7469098",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1801
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1425
+          },
+          {
+            "min_qty": 140,
+            "price": 0.1256
+          },
+          {
+            "min_qty": 490,
+            "price": 0.1055
+          },
+          {
+            "min_qty": 2520,
+            "price": 0.0965
+          },
+          {
+            "min_qty": 4970,
+            "price": 0.0912
+          }
+        ]
+      }
+    ],
+    "mcu_stm32_native": [
+      {
+        "lcsc_code": "C724041",
+        "lcsc_id": 724041,
+        "mpn": "STM32G030J6M6",
+        "manufacturer": "ST",
+        "package": "SOP-8",
+        "description": "-40℃~+85℃ 2V~3.6V 32 Bit 32KB 6 64MHz 8KB ARM Cortex-M0+ Built-in+External FLASH SOP-8 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 84,
+        "price_usd": 1.6703,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/753f35401d4598e355b1dd55569495e1.pdf?productCode=C724041",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 2.3709
+          },
+          {
+            "min_qty": 10,
+            "price": 2.0003
+          },
+          {
+            "min_qty": 30,
+            "price": 1.767
+          },
+          {
+            "min_qty": 100,
+            "price": 1.5287
+          },
+          {
+            "min_qty": 500,
+            "price": 1.4212
+          },
+          {
+            "min_qty": 1000,
+            "price": 1.3749
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C529330",
+        "lcsc_id": 529330,
+        "mpn": "STM32G030F6P6TR",
+        "manufacturer": "ST",
+        "package": "-",
+        "description": "",
+        "is_basic": false,
+        "stock": 4449,
+        "price_usd": 1.465,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/753f35401d4598e355b1dd55569495e1.pdf?productCode=C529330",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 1.465
+          },
+          {
+            "min_qty": 10,
+            "price": 1.2783
+          },
+          {
+            "min_qty": 30,
+            "price": 1.1016
+          },
+          {
+            "min_qty": 100,
+            "price": 0.9711
+          },
+          {
+            "min_qty": 500,
+            "price": 0.9166
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.8902
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C89040",
+        "lcsc_id": 89040,
+        "mpn": "STM32F030F4P6TR",
+        "manufacturer": "ST",
+        "package": "TSSOP-20",
+        "description": "-40℃~+85℃ 12bit 15 16KB 2.4V~3.6V 32 Bit 48MHz 4KB ARM Cortex-M0 Built-in FLASH TSSOP-20 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 37637,
+        "price_usd": 0.877,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/52cf37f8d2f5badea9eb87185d35894b.pdf?productCode=C89040",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.8168
+          },
+          {
+            "min_qty": 10,
+            "price": 0.6746
+          },
+          {
+            "min_qty": 30,
+            "price": 0.5738
+          },
+          {
+            "min_qty": 100,
+            "price": 0.4911
+          },
+          {
+            "min_qty": 500,
+            "price": 0.4646
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.4481
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C529415",
+        "lcsc_id": 529415,
+        "mpn": "STM32L010F4P6",
+        "manufacturer": "ST",
+        "package": "TSSOP-20",
+        "description": "-40℃~+85℃ 1.8V~3.6V 128Byte 12bit 16 16KB 2KB 32 Bit 32MHz ARM Cortex-M0+ Built-in FLASH TSSOP-20 Microcontrollers (MCU/MPU/SOC) ROHS",
+        "is_basic": false,
+        "stock": 19497,
+        "price_usd": 1.3621,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fd5c526cbc784393d4683da6fc0a0b02.pdf?productCode=C529415",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 1.0302
+          },
+          {
+            "min_qty": 10,
+            "price": 0.9358
+          },
+          {
+            "min_qty": 30,
+            "price": 0.8845
+          },
+          {
+            "min_qty": 100,
+            "price": 0.7387
+          },
+          {
+            "min_qty": 500,
+            "price": 0.7122
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.7006
+          }
+        ]
+      }
+    ],
+    "buzzer_passive_piezo_smd": [
+      {
+        "lcsc_code": "C184513",
+        "lcsc_id": 184513,
+        "mpn": "PKLCS1212E2000-R1",
+        "manufacturer": "muRata",
+        "package": "SMD,12x12mm",
+        "description": "-20℃~+70℃ 12mm 12mm 2kHz 3mm 76dB Passive (Externally Driven) Piezoelectric ±12.5V SMD,12x12mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 1186,
+        "price_usd": 1.1242,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9648c7b5e4cb65caaf63ae704bcb7115.pdf?productCode=C184513",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 1.9157
+          },
+          {
+            "min_qty": 10,
+            "price": 1.6315
+          },
+          {
+            "min_qty": 30,
+            "price": 1.4524
+          },
+          {
+            "min_qty": 100,
+            "price": 1.27
+          },
+          {
+            "min_qty": 500,
+            "price": 1.1863
+          },
+          {
+            "min_qty": 1000,
+            "price": 1.1518
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C113159",
+        "lcsc_id": 113159,
+        "mpn": "PKLCS1212E4001-R1",
+        "manufacturer": "muRata",
+        "package": "SMD,12x12mm",
+        "description": "-20℃~+70℃ 12mm 12mm 3mm 4kHz 84dB Passive (Externally Driven) Piezoelectric Surface Mount ±12.5V SMD,12x12mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 6335,
+        "price_usd": 1.033,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ac89e42a8287700d5c594015497173c6.pdf?productCode=C113159",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 1.0407
+          },
+          {
+            "min_qty": 10,
+            "price": 0.8925
+          },
+          {
+            "min_qty": 30,
+            "price": 0.8184
+          },
+          {
+            "min_qty": 100,
+            "price": 0.7459
+          },
+          {
+            "min_qty": 500,
+            "price": 0.7015
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.6784
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C391037",
+        "lcsc_id": 391037,
+        "mpn": "FUET-1230",
+        "manufacturer": "FUET",
+        "package": "SMD,12x12mm",
+        "description": "-20℃~+70℃ 12mm 12mm 1V~25V 3.3mm 3V 4kHz 5mA 75dB Passive (Externally Driven) Piezoelectric SMD,12x12mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 5588,
+        "price_usd": 0.4885,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/963474851e7733e21b779d6c6a8b1b6b.pdf?productCode=C391037",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.493
+          },
+          {
+            "min_qty": 10,
+            "price": 0.3838
+          },
+          {
+            "min_qty": 30,
+            "price": 0.3375
+          },
+          {
+            "min_qty": 100,
+            "price": 0.2796
+          },
+          {
+            "min_qty": 500,
+            "price": 0.2449
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.2283
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C201042",
+        "lcsc_id": 201042,
+        "mpn": "KLJ-1230",
+        "manufacturer": "KELIKING",
+        "package": "SMD,12x12mm",
+        "description": "-20℃~+70℃ 12mm 12mm 1mA 3.3mm 80dB Passive (Externally Driven) Piezoelectric SMD SMD,12x12mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 1977,
+        "price_usd": 0.654,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6b5e76651cc24343236a9ebd2fa551d5.pdf?productCode=C201042",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.6557
+          },
+          {
+            "min_qty": 10,
+            "price": 0.5259
+          },
+          {
+            "min_qty": 30,
+            "price": 0.4601
+          },
+          {
+            "min_qty": 100,
+            "price": 0.3944
+          },
+          {
+            "min_qty": 500,
+            "price": 0.3435
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.3238
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C910763",
+        "lcsc_id": 910763,
+        "mpn": "PKMCS0909E4000-R1",
+        "manufacturer": "muRata",
+        "package": "SMD,9x9mm",
+        "description": "-40℃~+85℃ 1.9mm 12.5V 4kHz 65dB 9mm 9mm Passive (Externally Driven) Piezoelectric SMD,9x9mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 1710,
+        "price_usd": 1.1064,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/68ecee76a59241f9b49d94957d1d10cd.pdf?productCode=C910763",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.9635
+          },
+          {
+            "min_qty": 10,
+            "price": 0.7908
+          },
+          {
+            "min_qty": 30,
+            "price": 0.7037
+          },
+          {
+            "min_qty": 100,
+            "price": 0.6182
+          },
+          {
+            "min_qty": 500,
+            "price": 0.5673
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.541
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C391035",
+        "lcsc_id": 391035,
+        "mpn": "FUET-9018",
+        "manufacturer": "FUET",
+        "package": "SMD,9x9mm",
+        "description": "-30℃~+70℃ 1V~25V 2.1mm 3V 4kHz 5mA 65dB 9mm 9mm Lead Passive (Externally Driven) Piezoelectric SMD,9x9mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 1666,
+        "price_usd": 0.5672,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6de8aa30da9a7fe532c63dca7a1bfdd7.pdf?productCode=C391035",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.5679
+          },
+          {
+            "min_qty": 10,
+            "price": 0.458
+          },
+          {
+            "min_qty": 30,
+            "price": 0.4022
+          },
+          {
+            "min_qty": 100,
+            "price": 0.348
+          },
+          {
+            "min_qty": 500,
+            "price": 0.3152
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.2988
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C391036",
+        "lcsc_id": 391036,
+        "mpn": "FUET-1109",
+        "manufacturer": "FUET",
+        "package": "SMD,9x11mm",
+        "description": "-20℃~+70℃ 11mm 1V~25V 2mm 3mA 4.1kHz 5V 70dB 9mm Lead Passive (Externally Driven) Piezoelectric SMD,9x11mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 1511,
+        "price_usd": 0.5065,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fe4293fa295efca8898be0b6154def8b.pdf?productCode=C391036",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.5092
+          },
+          {
+            "min_qty": 10,
+            "price": 0.3972
+          },
+          {
+            "min_qty": 30,
+            "price": 0.3477
+          },
+          {
+            "min_qty": 100,
+            "price": 0.2884
+          },
+          {
+            "min_qty": 500,
+            "price": 0.262
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.2456
+          }
+        ]
+      }
+    ],
+    "buzzer_electromagnetic_compare": [
+      {
+        "lcsc_code": "C95299",
+        "lcsc_id": 95299,
+        "mpn": "MLT-7525",
+        "manufacturer": "Huaneng",
+        "package": "SMD,7.5x7.5mm",
+        "description": "-20℃~+70℃ 2.5V~4.5V 2.7kHz 2.8mm 3.6V 7.5mm 7.5mm 80dB 95mA Electromagnetic Passive (Externally Driven) SMD,7.5x7.5mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 22592,
+        "price_usd": 0.2372,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e9a68beac8a22075fb0e6a2bf24eb274.pdf?productCode=C95299",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.2341
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1802
+          },
+          {
+            "min_qty": 150,
+            "price": 0.1539
+          },
+          {
+            "min_qty": 500,
+            "price": 0.1305
+          },
+          {
+            "min_qty": 2000,
+            "price": 0.1142
+          },
+          {
+            "min_qty": 4000,
+            "price": 0.1103
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C94599",
+        "lcsc_id": 94599,
+        "mpn": "MLT-8530",
+        "manufacturer": "Huaneng",
+        "package": "SMD,8.5x8.5mm",
+        "description": "-20℃~+70℃ 2.5V~4.5V 2.7kHz 3.3mm 3.6V 8.5mm 8.5mm 80dB 95mA Electromagnetic Passive (Externally Driven) SMD SMD,8.5x8.5mm Buzzers ROHS",
+        "is_basic": false,
+        "stock": 34481,
+        "price_usd": 0.1967,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/429a3f1176f34fa8b02d5f08c113d47d.pdf?productCode=C94599",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.199
+          },
+          {
+            "min_qty": 50,
+            "price": 0.155
+          },
+          {
+            "min_qty": 150,
+            "price": 0.1336
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.1057
+          },
+          {
+            "min_qty": 2000,
+            "price": 0.1005
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0973
+          }
+        ]
+      }
+    ],
+    "battery_holder_cr1220": [
+      {
+        "lcsc_code": "C7498147",
+        "lcsc_id": 7498147,
+        "mpn": "XDCR-1220-006",
+        "manufacturer": "Lian Xin Technology",
+        "package": "SMD",
+        "description": "-40℃~+85℃ Battery base CR1220 Gold SMD Button And Strip Battery Connector ROHS",
+        "is_basic": false,
+        "stock": 93661,
+        "price_usd": 0.1477,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/723786f1661daf54a654112da9023b46.pdf?productCode=C7498147",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1483
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1156
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0981
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0842
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.0793
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0761
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C964723",
+        "lcsc_id": 964723,
+        "mpn": "BS-12-B3AA003",
+        "manufacturer": "MYOUNG",
+        "package": "-",
+        "description": "-25~85℃ Battery base CR1220 Phosphor bronze - ROHS",
+        "is_basic": false,
+        "stock": 50525,
+        "price_usd": 0.2066,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/c384b7f68826e889d9471884aa1b7908.pdf?productCode=C964723",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.2021
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1884
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.1516
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.1448
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C964819",
+        "lcsc_id": 964819,
+        "mpn": "MY-1220-03-R",
+        "manufacturer": "MYOUNG",
+        "package": "-",
+        "description": "Battery buckle CR1220 Nickel plated Phosphor bronze - ROHS",
+        "is_basic": false,
+        "stock": 35768,
+        "price_usd": 0.1423,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9dd3632506bfa087bc531ba6cd9938e2.pdf?productCode=C964819",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.153
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1451
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.1138
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.1098
+          }
+        ]
+      }
+    ],
+    "battery_holder_cr1632": [
+      {
+        "lcsc_code": "C2829975",
+        "lcsc_id": 2829975,
+        "mpn": "GT-CR1632-1Au",
+        "manufacturer": "G-Switch",
+        "package": "SMD",
+        "description": "-20℃~+70℃ Battery base CR1632 Gold High Conductivity Copper SMD Button And Strip Battery Connector ROHS",
+        "is_basic": false,
+        "stock": 1782,
+        "price_usd": 0.5475,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fd08dc82c057e6e176c52660f82a8ddb.pdf?productCode=C2829975",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 1,
+            "price": 0.5488
+          },
+          {
+            "min_qty": 10,
+            "price": 0.4338
+          },
+          {
+            "min_qty": 60,
+            "price": 0.3697
+          },
+          {
+            "min_qty": 120,
+            "price": 0.3073
+          },
+          {
+            "min_qty": 480,
+            "price": 0.281
+          },
+          {
+            "min_qty": 1200,
+            "price": 0.2629
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C2902337",
+        "lcsc_id": 2902337,
+        "mpn": "MY-1632-03",
+        "manufacturer": "MYOUNG",
+        "package": "-",
+        "description": "Battery buckle CR1632 Nickel plated Phosphor bronze - ROHS",
+        "is_basic": false,
+        "stock": 1276,
+        "price_usd": 0.1402,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e2ad4217d00beddd58f696e36cce27ed.pdf?productCode=C2902337",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1397
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1107
+          },
+          {
+            "min_qty": 150,
+            "price": 0.0962
+          },
+          {
+            "min_qty": 1500,
+            "price": 0.0812
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0725
+          },
+          {
+            "min_qty": 4500,
+            "price": 0.0681
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C969910",
+        "lcsc_id": 969910,
+        "mpn": "BS-1632-1",
+        "manufacturer": "",
+        "package": "-",
+        "description": "-55~85℃ Battery base CR1632 - ROHS",
+        "is_basic": false,
+        "stock": 1100,
+        "price_usd": 0.1453,
+        "datasheet_url": "",
+        "attributes": {},
+        "prices": []
+      }
+    ],
+    "battery_holder_cr2032": [
+      {
+        "lcsc_code": "C7498148",
+        "lcsc_id": 7498148,
+        "mpn": "XDCR-2032-603",
+        "manufacturer": "Lian Xin Technology",
+        "package": "SMD",
+        "description": "-40℃~+85℃ Battery base CR2032 Tin SMD Button And Strip Battery Connector ROHS",
+        "is_basic": false,
+        "stock": 23919,
+        "price_usd": 0.1696,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4c85ce2e0739ead20dddb9d260f09c54.pdf?productCode=C7498148",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.1742
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1372
+          },
+          {
+            "min_qty": 200,
+            "price": 0.1199
+          },
+          {
+            "min_qty": 500,
+            "price": 0.1001
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.0912
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0859
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C22363833",
+        "lcsc_id": 22363833,
+        "mpn": "CR2032-BS-6",
+        "manufacturer": "Lian Xin Technology",
+        "package": "SMD",
+        "description": "Battery base CR2032 Gold SMD Button And Strip Battery Connector ROHS",
+        "is_basic": false,
+        "stock": 16228,
+        "price_usd": 0.2387,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/77e002a0853f5a785aad9598d819c694.pdf?productCode=C22363833",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.2393
+          },
+          {
+            "min_qty": 50,
+            "price": 0.1883
+          },
+          {
+            "min_qty": 200,
+            "price": 0.1664
+          },
+          {
+            "min_qty": 500,
+            "price": 0.139
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.1269
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.1196
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C7498149",
+        "lcsc_id": 7498149,
+        "mpn": "BS-CR2032-8",
+        "manufacturer": "Lian Xin Technology",
+        "package": "SMD",
+        "description": "-40℃~+85℃ Battery base CR2032 Gold SMD Button And Strip Battery Connector ROHS",
+        "is_basic": false,
+        "stock": 8620,
+        "price_usd": 0.2328,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5240976ae1dd263cba2c741c23fa30c5.pdf?productCode=C7498149",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.2392
+          },
+          {
+            "min_qty": 50,
+            "price": 0.188
+          },
+          {
+            "min_qty": 200,
+            "price": 0.1641
+          },
+          {
+            "min_qty": 500,
+            "price": 0.1367
+          },
+          {
+            "min_qty": 2500,
+            "price": 0.1246
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.1173
+          }
+        ]
+      }
+    ],
+    "switch_tactile_smd": [
+      {
+        "lcsc_code": "C2681476",
+        "lcsc_id": 2681476,
+        "mpn": "TS3425BA",
+        "manufacturer": "SHOU HAN",
+        "package": "SMD-4P,4.2x3.2mm",
+        "description": "-20℃~+70℃ 12V 2.5N 2.5mm 3.2mm 30,000 cycles 4.2mm 50mA J-Lead No Oval Button SPST Surface Mount,Vertical White Without Bracket SMD-4P,4.2x3.2mm Tactile Switches ROHS",
+        "is_basic": false,
+        "stock": 317462,
+        "price_usd": 0.0305,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/be121a33eb033319fccfeae5466f469e.pdf?productCode=C2681476",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 20,
+            "price": 0.0308
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0237
+          },
+          {
+            "min_qty": 600,
+            "price": 0.0205
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0165
+          },
+          {
+            "min_qty": 9000,
+            "price": 0.0155
+          },
+          {
+            "min_qty": 21000,
+            "price": 0.0149
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C5363482",
+        "lcsc_id": 5363482,
+        "mpn": "TS2306A 200gf 002",
+        "manufacturer": "SHOU HAN",
+        "package": "SMD,3x2mm",
+        "description": "-20℃~+70℃ 0.6mm 100,000 cycles 12V 2N 2mm 3.5mm 50mA No Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket Yellow SMD,3x2mm Tactile Switches ROHS",
+        "is_basic": false,
+        "stock": 401304,
+        "price_usd": 0.0599,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5b74d24e8340ceb6c7e778a2b00b8e58.pdf?productCode=C5363482",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 10,
+            "price": 0.0523
+          },
+          {
+            "min_qty": 100,
+            "price": 0.0418
+          },
+          {
+            "min_qty": 300,
+            "price": 0.0365
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.032
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0295
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0285
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C5363479",
+        "lcsc_id": 5363479,
+        "mpn": "TS5208A 160gf 025",
+        "manufacturer": "SHOU HAN",
+        "package": "SMD",
+        "description": "-20℃~+70℃ 0.8mm 1.6N 100,000 cycles 12V 4.8mm 4.8mm 50mA Gold No Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD Tactile Switches ROHS",
+        "is_basic": false,
+        "stock": 372172,
+        "price_usd": 0.0204,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/8b402bbfa58224a10e2370c13e93a6b5.pdf?productCode=C5363479",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0205
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0163
+          },
+          {
+            "min_qty": 1500,
+            "price": 0.0139
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0125
+          },
+          {
+            "min_qty": 25000,
+            "price": 0.0112
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0106
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C318884",
+        "lcsc_id": 318884,
+        "mpn": "TS-1187A-B-A-B",
+        "manufacturer": "XKB Connection",
+        "package": "SMD-4P,5.1x5.1mm",
+        "description": "-30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+        "is_basic": true,
+        "stock": 586665,
+        "price_usd": 0.0207,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/56c8799ae5193945a16a1ffbe378246a.pdf?productCode=C318884",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 20,
+            "price": 0.0198
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0151
+          },
+          {
+            "min_qty": 600,
+            "price": 0.013
+          },
+          {
+            "min_qty": 4000,
+            "price": 0.0112
+          },
+          {
+            "min_qty": 8000,
+            "price": 0.0106
+          },
+          {
+            "min_qty": 20000,
+            "price": 0.0102
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C720477",
+        "lcsc_id": 720477,
+        "mpn": "TS-1088-AR02016",
+        "manufacturer": "XUNPU",
+        "package": "SMD,4x3mm",
+        "description": "-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+        "is_basic": true,
+        "stock": 1161627,
+        "price_usd": 0.0528,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0475ac02febf455ca9ddcfb380b0df0d.pdf?productCode=C720477",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 10,
+            "price": 0.051
+          },
+          {
+            "min_qty": 100,
+            "price": 0.0408
+          },
+          {
+            "min_qty": 300,
+            "price": 0.0355
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0312
+          },
+          {
+            "min_qty": 4000,
+            "price": 0.0288
+          },
+          {
+            "min_qty": 8000,
+            "price": 0.0278
+          }
+        ]
+      }
+    ],
+    "switch_slide_backup": [
+      {
+        "lcsc_code": "C431540",
+        "lcsc_id": 431540,
+        "mpn": "MSK12C02",
+        "manufacturer": "SHOU HAN",
+        "package": "SMD,8x2.8mm",
+        "description": "-20℃~+70℃ 1.4mm 1.6mm 10,000 cycles 12V 150gf 2.8mm 50mA 8mm Beryllium Bronze Black Rectangular Columnar SMD(SMT) Tab SPDT Silver Surface Mount, Right Angle SMD,8x2.8mm Slide Switches ROHS",
+        "is_basic": false,
+        "stock": 215039,
+        "price_usd": 0.0618,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5162155576bfd231c35aa9a893d25c8c.pdf?productCode=C431540",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 10,
+            "price": 0.0522
+          },
+          {
+            "min_qty": 100,
+            "price": 0.0417
+          },
+          {
+            "min_qty": 300,
+            "price": 0.0363
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0303
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0288
+          },
+          {
+            "min_qty": 9000,
+            "price": 0.0277
+          }
+        ]
+      }
+    ],
+    "led_0805_and_reverse": [
+      {
+        "lcsc_code": "C2296",
+        "lcsc_id": 2296,
+        "mpn": "KT-0805Y",
+        "manufacturer": "Hubei KENTO Elec",
+        "package": "0805",
+        "description": "-40℃~+85℃ 1.8V~2.4V 120° 175mcd 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 722262,
+        "price_usd": 0.0147,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3f6a14f9ea2fc39f6e05d2ab0fa53e2b.pdf?productCode=C2296",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0125
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0098
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0084
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0069
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0068
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C84256",
+        "lcsc_id": 84256,
+        "mpn": "NCD0805R1",
+        "manufacturer": "NATIONSTAR",
+        "package": "0805",
+        "description": "-30℃~+85℃ 1.6V~2.6V 130° 195mcd 25mA 615nm~630nm 630nm 65mW Discrete Diode Red 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 3952832,
+        "price_usd": 0.0133,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e3e35db60c068efe42b02d21fe498cf3.pdf?productCode=C84256",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0135
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0106
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0089
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0079
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0075
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0072
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C965820",
+        "lcsc_id": 965820,
+        "mpn": "XL-2012WWC",
+        "manufacturer": "XINGLIGHT",
+        "package": "0805",
+        "description": "-40℃~+85℃ 120° 20mA 2500K~3100K 3.3V 70mW 900mcd Discrete Diode Top-mount Warm White Yellow Lens 0805 LED Indication - Discrete ROHS",
+        "is_basic": false,
+        "stock": 164253,
+        "price_usd": 0.0138,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/d941455ebb224a8ce1ffd83a663e289c.pdf?productCode=C965820",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0135
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0106
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0084
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0074
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0066
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0061
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C34499",
+        "lcsc_id": 34499,
+        "mpn": "KT-0805W",
+        "manufacturer": "Hubei KENTO Elec",
+        "package": "0805",
+        "description": "-30℃~+85℃ 120° 13172K~100000K 2.6V~3.2V 25mA 350mcd 80mW Discrete Diode Top-mount White Yellow Lens 0805 LED Indication - Discrete ROHS",
+        "is_basic": true,
+        "stock": 432801,
+        "price_usd": 0.0196,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/48953f05e6e6e0a517af2e319c9c297c.pdf?productCode=C34499",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0199
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0158
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0123
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0109
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0097
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0091
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C2827254",
+        "lcsc_id": 2827254,
+        "mpn": "P2-1206RTCS2-0.9T-F",
+        "manufacturer": "TUOZHAN",
+        "package": "1206",
+        "description": "-40℃~+85℃ 1.8V~2.4V 120° 20mA 250mcd 60mW 618nm~625nm 630nm Discrete Diode Red Reverse Mount Water Clear 1206 LED Indication - Discrete ROHS",
+        "is_basic": false,
+        "stock": 692599,
+        "price_usd": 0.009,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b5d09fa0f509890b936ba197b915c6f4.pdf?productCode=C2827254",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 50,
+            "price": 0.0089
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0069
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0061
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0054
+          },
+          {
+            "min_qty": 24000,
+            "price": 0.0048
+          },
+          {
+            "min_qty": 51000,
+            "price": 0.0045
+          }
+        ]
+      }
+    ],
+    "passives_0805_and_backup_fet": [
+      {
+        "lcsc_code": "C17408",
+        "lcsc_id": 17408,
+        "mpn": "0805W8F1000T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55℃~+155℃ 100Ω 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 4222157,
+        "price_usd": 0.0042,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17408",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0032
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0023
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0018
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0015
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0013
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C17557",
+        "lcsc_id": 17557,
+        "mpn": "0805W8F2200T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55℃~+155℃ 125mW 150V 220Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 998442,
+        "price_usd": 0.0055,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17557",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0028
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0021
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0016
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0015
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0013
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C17710",
+        "lcsc_id": 17710,
+        "mpn": "0805W8F4700T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55℃~+155℃ 125mW 150V 470Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 1765604,
+        "price_usd": 0.0028,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17710",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0028
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0021
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0017
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0016
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0013
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C17513",
+        "lcsc_id": 17513,
+        "mpn": "0805W8F1001T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55℃~+155℃ 125mW 150V 1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 31727738,
+        "price_usd": 0.0028,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17513",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0028
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0021
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0016
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0014
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0012
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C17604",
+        "lcsc_id": 17604,
+        "mpn": "0805W8F2001T5E",
+        "manufacturer": "UNI-ROYAL",
+        "package": "0805",
+        "description": "-55℃~+155℃ 125mW 150V 2kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+        "is_basic": true,
+        "stock": 3475171,
+        "price_usd": 0.0039,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17604",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 100,
+            "price": 0.0024
+          },
+          {
+            "min_qty": 1000,
+            "price": 0.0019
+          },
+          {
+            "min_qty": 5000,
+            "price": 0.0015
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0014
+          },
+          {
+            "min_qty": 50000,
+            "price": 0.0012
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C49678",
+        "lcsc_id": 49678,
+        "mpn": "CC0805KRX7R9BB104",
+        "manufacturer": "YAGEO",
+        "package": "0805",
+        "description": "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+        "is_basic": true,
+        "stock": 13011351,
+        "price_usd": 0.0189,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C49678",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 20,
+            "price": 0.0123
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0081
+          },
+          {
+            "min_qty": 600,
+            "price": 0.0063
+          },
+          {
+            "min_qty": 1600,
+            "price": 0.0049
+          },
+          {
+            "min_qty": 9600,
+            "price": 0.0043
+          },
+          {
+            "min_qty": 19200,
+            "price": 0.0039
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C15850",
+        "lcsc_id": 15850,
+        "mpn": "CL21A106KAYNNNE",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "package": "0805",
+        "description": "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+        "is_basic": true,
+        "stock": 9495996,
+        "price_usd": 0.0692,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 20,
+            "price": 0.0222
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0167
+          },
+          {
+            "min_qty": 600,
+            "price": 0.0143
+          },
+          {
+            "min_qty": 2000,
+            "price": 0.0125
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0117
+          },
+          {
+            "min_qty": 20000,
+            "price": 0.0112
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C45783",
+        "lcsc_id": 45783,
+        "mpn": "CL21A226MAQNNNE",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "package": "0805",
+        "description": "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+        "is_basic": true,
+        "stock": 3774692,
+        "price_usd": 0.2384,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C45783",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 20,
+            "price": 0.0618
+          },
+          {
+            "min_qty": 200,
+            "price": 0.0517
+          },
+          {
+            "min_qty": 600,
+            "price": 0.0466
+          },
+          {
+            "min_qty": 2000,
+            "price": 0.0423
+          },
+          {
+            "min_qty": 10000,
+            "price": 0.0409
+          },
+          {
+            "min_qty": 20000,
+            "price": 0.0399
+          }
+        ]
+      },
+      {
+        "lcsc_code": "C20917",
+        "lcsc_id": 20917,
+        "mpn": "AO3400A",
+        "manufacturer": "AOS",
+        "package": "SOT-23",
+        "description": "-55℃~+150℃ 1 N-channel 1.45V 1.4W 30V 48mΩ@2.5V 5.7A 50pF 630pF 75pF 7nC@10V N-Channel SOT-23 MOSFETs ROHS",
+        "is_basic": true,
+        "stock": 1250126,
+        "price_usd": 0.0895,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/130876b936da464599428c58fd8de8f6.pdf?productCode=C20917",
+        "attributes": {},
+        "prices": [
+          {
+            "min_qty": 5,
+            "price": 0.0788
+          },
+          {
+            "min_qty": 50,
+            "price": 0.0622
+          },
+          {
+            "min_qty": 150,
+            "price": 0.0537
+          },
+          {
+            "min_qty": 500,
+            "price": 0.0467
+          },
+          {
+            "min_qty": 3000,
+            "price": 0.0442
+          },
+          {
+            "min_qty": 6000,
+            "price": 0.0426
+          }
+        ]
+      }
+    ]
+  }
+}
