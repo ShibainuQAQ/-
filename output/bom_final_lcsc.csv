@@ -1,0 +1,9 @@
+Designator,Quantity,LCSC Part #,MPN,Manufacturer,Footprint,Value/Description,Unit Price (USD),Recommended Qty (5 Boards + Spares),Notes
+U1,1,C5292059,PY32F002AF15P6TU,PUYA,TSSOP-20,ARM Cortex-M0+ MCU；24MHz；20KB Flash；3KB SRAM,0.2130,6,Extended；独立SWD/NRST；PY32软件工具链TODO_VERIFY_TOOLCHAIN
+BZ1,1,C391037,FUET-1230,FUET,"SMD,12x12mm",4kHz无源压电蜂鸣器,0.4885,6,Extended；PDF高度3.0mm而JSON为3.3mm；按3.3mm预留并TODO_VERIFY_DATASHEET
+BT1,1,C2902337,MY-1632-03,MYOUNG,SMD（按原厂图纸）,CR1632纽扣电池座,0.1402,6,Extended；不含电池本体；拉脱力未给出须做甩动跌落测试
+SW1,1,C2681476,TS3425BA,SHOU HAN,"SMD-4P,4.2x3.2mm",250±40gf防误触轻触开关,0.0305,6,Extended；默认1.0秒长按；使用MCU内部上拉
+D1,1,C2296,KT-0805Y,Hubei KENTO Elec,0805,黄色0805 LED,0.0147,6,Basic；默认背面微光；反贴红光备选需另增透光结构评审
+"R1,R2",2,C17710,0805W8F4700T5E,UNI-ROYAL,0805,470Ω 0805电阻,0.0028,12,Basic；R1限制LED电流且R2限制BTL电流；100Ω或220Ω不可直接替换必须重算与实测
+C1,1,C49678,CC0805KRX7R9BB104,YAGEO,0805,100nF 50V X7R陶瓷电容,0.0189,6,Basic；靠近U1电源脚
+C2,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10uF 25V X5R陶瓷电容,0.0692,6,Basic；抑制纽扣电池脉冲压降；有效容量与偏压特性TODO_VERIFY_DATASHEET

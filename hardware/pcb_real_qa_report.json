@@ -1,0 +1,88 @@
+{
+  "bottomPreview": {
+    "errors": [
+      "bottomPreview: missing/non-string base64"
+    ],
+    "pass": false
+  },
+  "drc": {
+    "errors": [
+      "detailed DRC is not an object"
+    ],
+    "pass": false
+  },
+  "errors": [
+    "build did not complete: initialized ['PCB1 did not become ready: notLoaded']",
+    "runtime layout verification not passed",
+    "finalPads is not an array",
+    "routes skipped because final pads are invalid",
+    "unconnected ratlines: None",
+    "detailed DRC is not an object",
+    "conservative DRC rules are not applied and readback-verified",
+    "verified rule signalWidthMinimum is not 0.2mm",
+    "verified rule signalClearanceMinimum is not 0.2mm",
+    "verified rule powerWidth is not 0.4mm",
+    "verified rule viaDiameter is not 0.6mm",
+    "verified rule viaHole is not 0.3mm",
+    "verified rule boardCopperMinimum is not 0.3mm",
+    "verified rule silkWidthMinimum is not 0.15mm",
+    "GND thermal relief readback/four-spoke visual verification incomplete",
+    "GND pours missing fill or preserveSilos is not false",
+    "expected actual GND fills on Top and Bottom",
+    "NPTH readback is not blank-net non-plated ROUND D3.2mm",
+    "NPTH Gerber/drill verification flag is not true",
+    "real artwork primitive counts/darkwave mask evidence mismatch",
+    "Gerber: missing/non-string base64",
+    "topPreview: missing/non-string base64",
+    "bottomPreview: missing/non-string base64",
+    "PDF: missing/non-string base64",
+    "builder does not declare completed release gates"
+  ],
+  "gerber": {
+    "errors": [
+      "Gerber: missing/non-string base64"
+    ],
+    "pass": false
+  },
+  "inputResult": "D:\\dsh work\\摩斯声波\\hardware\\pcb_build_result.json",
+  "mode": "real_build_result_verification",
+  "pads": {
+    "errors": [
+      "finalPads is not an array"
+    ],
+    "pass": false
+  },
+  "pass": false,
+  "pdf": {
+    "errors": [
+      "PDF: missing/non-string base64"
+    ],
+    "pass": false
+  },
+  "projectUuid": "870dbc7b710447098ba4cbff68b8d7ea",
+  "routing": {
+    "errors": [
+      "routes skipped because final pads are invalid"
+    ],
+    "pass": false
+  },
+  "schema": "morse-wave.pcb-real-qa-report.v1",
+  "summary": {
+    "bottomPreviewPass": false,
+    "drcPass": false,
+    "errorCount": 25,
+    "gerberPass": false,
+    "padsPass": false,
+    "pdfPass": false,
+    "routingPass": false,
+    "topPreviewPass": false,
+    "unresolvedGuiCount": 0
+  },
+  "topPreview": {
+    "errors": [
+      "topPreview: missing/non-string base64"
+    ],
+    "pass": false
+  },
+  "unresolvedGuiTakeover": []
+}

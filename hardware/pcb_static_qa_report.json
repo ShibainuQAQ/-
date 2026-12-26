@@ -1,0 +1,584 @@
+{
+  "artwork": {
+    "counts": {
+      "ENIG_ACCENTS": 4,
+      "TOP_COPPER_DARKWAVE": 48,
+      "TOP_SILK_MAINWAVE": 9
+    },
+    "errors": [],
+    "metrics": {
+      "copperBoardMarginMm": 2.159999999999998,
+      "copperHoleMarginMm": 3.769698346344156,
+      "copperMinSpacingMm": 0.33723399999999515,
+      "silkMinBoardMarginMm": 1.2599999999999996,
+      "silkMinHoleCenterMarginMm": 6.600186564566691
+    },
+    "pass": true
+  },
+  "board": {
+    "closureMaxGapMm": 8.881784197001252e-16,
+    "errors": [],
+    "pass": true
+  },
+  "boundary": "Static/synthetic evidence only. Real PCB build, DRC, Gerber, NPTH drill, PDF and two previews remain unexecuted.",
+  "candidateLayouts": {
+    "errors": [],
+    "failingAssignments": [],
+    "failingCandidateCount": 0,
+    "pass": true,
+    "passingAssignments": [
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            25.8,
+            3.625
+          ],
+          "R2": [
+            25.8,
+            5.425
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            25.8,
+            3.625
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            25.8,
+            5.425
+          ],
+          "R2": [
+            25.8,
+            3.625
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            25.8,
+            5.425
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            3.625
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            5.425
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            1.825
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            25.8,
+            1.825
+          ],
+          "R2": [
+            25.8,
+            5.425
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            25.8,
+            1.825
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            25.8,
+            5.425
+          ],
+          "R2": [
+            25.8,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            25.8,
+            5.425
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            5.425
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            3.625
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            25.8,
+            1.825
+          ],
+          "R2": [
+            25.8,
+            3.625
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            25.8,
+            1.825
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            25.8,
+            3.625
+          ],
+          "R2": [
+            25.8,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            25.8,
+            3.625
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            1.825
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            25.8,
+            3.625
+          ]
+        },
+        "errors": []
+      },
+      {
+        "assignment": {
+          "C1": [
+            25.8,
+            5.425
+          ],
+          "C2": [
+            10.0,
+            5.0
+          ],
+          "R2": [
+            13.0,
+            1.825
+          ]
+        },
+        "errors": []
+      }
+    ],
+    "passingCandidateCount": 21,
+    "uniqueCandidateCount": 21
+  },
+  "errors": [],
+  "frozenHashes": {
+    "assets/board_outline.json": {
+      "actual": "22cae56af10f33b376b07c1d89cbd1c8f81988f3d23817f101be58f8752e5183",
+      "expected": "22cae56af10f33b376b07c1d89cbd1c8f81988f3d23817f101be58f8752e5183",
+      "pass": true
+    },
+    "assets/front_artwork_primitives.json": {
+      "actual": "c9673385372f58846fa1c95e7a1ca3e2eb977e8135f143365c1798b426b43d7b",
+      "expected": "c9673385372f58846fa1c95e7a1ca3e2eb977e8135f143365c1798b426b43d7b",
+      "pass": true
+    }
+  },
+  "javascript": {
+    "checks": {
+      "EMBEDDED_ARTWORK_JSON": {
+        "detail": "exact source JSON match",
+        "pass": true
+      },
+      "EMBEDDED_BOARD_JSON": {
+        "detail": "exact source JSON match",
+        "pass": true
+      },
+      "EMBEDDED_TRUTH_JSON": {
+        "detail": "exact source JSON match",
+        "pass": true
+      },
+      "async_iife": {
+        "detail": "async IIFE return value",
+        "pass": true
+      },
+      "guard_precedes_open_import": {
+        "detail": {
+          "empty": 84258,
+          "guard": 81343,
+          "import": 87899,
+          "open": 81703
+        },
+        "pass": true
+      },
+      "literal_1000 / 25.4": {
+        "detail": "1000 / 25.4",
+        "pass": true
+      },
+      "literal_870dbc7b710447098ba4cbff68b8d7ea": {
+        "detail": "870dbc7b710447098ba4cbff68b8d7ea",
+        "pass": true
+      },
+      "literal_NPTH_COPPER_CLEAR_MM = 1.00": {
+        "detail": "NPTH_COPPER_CLEAR_MM = 1.00",
+        "pass": true
+      },
+      "literal_NPTH_SIGNAL_CLEAR_MM = 1.50": {
+        "detail": "NPTH_SIGNAL_CLEAR_MM = 1.50",
+        "pass": true
+      },
+      "literal_PCB1": {
+        "detail": "PCB1",
+        "pass": true
+      },
+      "literal_POWER_WIDTH_MM = 0.40": {
+        "detail": "POWER_WIDTH_MM = 0.40",
+        "pass": true
+      },
+      "literal_SIGNAL_WIDTH_MM = 0.20": {
+        "detail": "SIGNAL_WIDTH_MM = 0.20",
+        "pass": true
+      },
+      "literal_VIA_DIAMETER_MM = 0.60": {
+        "detail": "VIA_DIAMETER_MM = 0.60",
+        "pass": true
+      },
+      "literal_VIA_HOLE_MM = 0.30": {
+        "detail": "VIA_HOLE_MM = 0.30",
+        "pass": true
+      },
+      "literal_fb6c973f7632c091": {
+        "detail": "fb6c973f7632c091",
+        "pass": true
+      },
+      "no_forbidden_or_unsafe_calls": {
+        "detail": [],
+        "pass": true
+      },
+      "node_syntax_check": {
+        "pass": true,
+        "returnCode": 0,
+        "run": true,
+        "stderr": "",
+        "stdout": ""
+      },
+      "required_api_and_fail_closed_tokens": {
+        "detail": [],
+        "pass": true
+      }
+    },
+    "errors": [],
+    "pass": true
+  },
+  "negativeTests": {
+    "bt1_wings_1": {
+      "detected": [
+        "BT1.1 requires two distinct C2902337 wing pads"
+      ],
+      "pass": true
+    },
+    "bt1_wings_2": {
+      "detected": [],
+      "pass": true
+    },
+    "bt1_wings_3": {
+      "detected": [
+        "BT1.1 requires two distinct C2902337 wing pads"
+      ],
+      "pass": true
+    },
+    "drc_incomplete_must_fail": {
+      "detected": [
+        "DRC failedItems=1; result incomplete/failed"
+      ],
+      "pass": true
+    },
+    "drc_pass_fixture": {
+      "pass": true
+    },
+    "drc_unknown_state_must_fail": {
+      "detected": [
+        "unknown DRC state 'done'",
+        "DRC state is done, not passed"
+      ],
+      "pass": true
+    },
+    "drc_violation_must_fail": {
+      "detected": [
+        "DRC totalCount=1, expected 0",
+        "DRC contains 1 violations"
+      ],
+      "pass": true
+    },
+    "gerber_filename_fixture": {
+      "pass": true
+    },
+    "gerber_missing_npth_must_fail": {
+      "pass": true
+    },
+    "npth_crossing_geometry_must_fail": {
+      "pass": true
+    },
+    "png_crc_must_fail": {
+      "pass": true
+    },
+    "png_low_resolution_must_fail": {
+      "pass": true
+    },
+    "png_valid_fixture": {
+      "pass": true
+    },
+    "rounded_corner_board_outside": {
+      "pass": true
+    },
+    "same_net_graph_fixture": {
+      "detected": [],
+      "pass": true
+    },
+    "same_net_graph_island_must_fail": {
+      "detected": [
+        "GND: explicit connection graph has 2 islands"
+      ],
+      "pass": true
+    },
+    "top_clear": {
+      "detected": [],
+      "pass": true
+    },
+    "top_darkwave": {
+      "detected": [
+        "route 0: insufficient Top darkwave clearance"
+      ],
+      "pass": true
+    },
+    "top_npth": {
+      "detected": [
+        "route 0: NPTH signal clearance <1.50mm"
+      ],
+      "pass": true
+    }
+  },
+  "pass": true,
+  "realDrcObtained": false,
+  "realEdaExecuted": false,
+  "realGerberObtained": false,
+  "schema": "morse-wave.pcb-static-qa-report.v1",
+  "status": "static_only/not_real_eda"
+}
