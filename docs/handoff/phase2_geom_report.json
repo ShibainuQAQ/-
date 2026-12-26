@@ -1,0 +1,361 @@
+{
+  "schema": "morse-wave.phase2-g2-report.v1",
+  "overall_pass": true,
+  "exit_code": 0,
+  "units": "mm",
+  "inputs": [
+    {
+      "path": "assets\\board_outline.dxf",
+      "sha256": "8a3f10f5c648da90bace35b984bcd9e63ea109504f9af317d13732c81e7d1e57"
+    },
+    {
+      "path": "assets\\front_artwork.dxf",
+      "sha256": "b3040b1a367a1ee14a200e29a05ab955c866000bb79df810156570f16eeb8d7d"
+    },
+    {
+      "path": "assets\\board_outline.json",
+      "sha256": "22cae56af10f33b376b07c1d89cbd1c8f81988f3d23817f101be58f8752e5183"
+    },
+    {
+      "path": "assets\\front_artwork_primitives.json",
+      "sha256": "c9673385372f58846fa1c95e7a1ca3e2eb977e8135f143365c1798b426b43d7b"
+    }
+  ],
+  "board": {
+    "size_mm": [
+      42.0,
+      24.0
+    ],
+    "closure_max_gap_mm": 8.881784197001252e-16,
+    "self_intersections": 0,
+    "npth_diameter_mm": 3.2,
+    "npth_fr4_edge_mm": 2.9
+  },
+  "artwork": {
+    "copper_min_width": 0.2,
+    "copper_min_edge_clearance": 2.16,
+    "copper_min_hole_center_clearance": 5.369698,
+    "silk_min_width": 0.18,
+    "silk_min_text_height": 1.0,
+    "silk_min_edge_clearance": 1.35,
+    "silk_min_hole_center_clearance": 6.600187,
+    "copper_min_spacing": 0.337234
+  },
+  "artwork_primitive_counts": {
+    "TOP_COPPER_DARKWAVE": 48,
+    "ENIG_ACCENTS": 4,
+    "TOP_SILK_MAINWAVE": 9
+  },
+  "mechanical": {
+    "collision_count": 0,
+    "collisions": [],
+    "min_board_edge_clearance": 0.5648408676228152,
+    "min_hole_edge_clearance": 2.099999999999999,
+    "board_edge_clearance_by_part": {
+      "BT1": 0.564841,
+      "BZ1": 1.719375,
+      "U1": 0.65,
+      "SW1": 0.629346,
+      "D1": 3.6,
+      "R1": 1.2,
+      "R2": 1.2,
+      "C1": 1.2,
+      "C2": 1.2,
+      "TP1": 6.0,
+      "TP2": 6.0,
+      "TP3": 6.0,
+      "TP4": 6.0,
+      "TP5": 6.0
+    },
+    "hole_edge_clearance_by_part": {
+      "BT1": 2.1,
+      "BZ1": 22.340343,
+      "U1": 21.9,
+      "SW1": 29.802548,
+      "D1": 30.307679,
+      "R1": 3.344947,
+      "R2": 6.175121,
+      "C1": 9.098248,
+      "C2": 12.054761,
+      "TP1": 8.511874,
+      "TP2": 10.493387,
+      "TP3": 12.480128,
+      "TP4": 14.470159,
+      "TP5": 16.462392
+    },
+    "envelopes_only": true,
+    "bt1_width_note": "23.5 mm envelope includes the drawing's 23.2 +/-0.3 mm length tolerance"
+  },
+  "previews": [
+    {
+      "path": "output\\previews\\front_hasl_green_preview.png",
+      "width_px": 2460,
+      "height_px": 1580,
+      "bytes": 152148
+    },
+    {
+      "path": "output\\previews\\front_enig_gold_preview.png",
+      "width_px": 2460,
+      "height_px": 1580,
+      "bytes": 149139
+    },
+    {
+      "path": "output\\previews\\mechanical_budget_preview.png",
+      "width_px": 2460,
+      "height_px": 1580,
+      "bytes": 139822
+    }
+  ],
+  "checks": [
+    {
+      "id": "input_files",
+      "pass": true,
+      "measured": [
+        "board_outline.dxf",
+        "front_artwork.dxf",
+        "board_outline.json",
+        "front_artwork_primitives.json"
+      ],
+      "required": "all four files exist"
+    },
+    {
+      "id": "board_entity_count",
+      "pass": true,
+      "measured": 8,
+      "required": "8 lines/arcs"
+    },
+    {
+      "id": "dxf_physical_size",
+      "pass": true,
+      "measured": [
+        42.0,
+        24.0
+      ],
+      "required": "42.00 x 24.00 mm +/-0.02 mm"
+    },
+    {
+      "id": "json_physical_size",
+      "pass": true,
+      "measured": [
+        42.0,
+        24.0
+      ],
+      "required": "42.00 x 24.00 mm +/-0.02 mm"
+    },
+    {
+      "id": "board_closure",
+      "pass": true,
+      "measured": "8.882e-16 mm",
+      "required": "< 1e-4 mm"
+    },
+    {
+      "id": "no_zero_length",
+      "pass": true,
+      "measured": {
+        "min_line_mm": 18.0,
+        "min_arc_sweep_deg": 90.0
+      },
+      "required": "> 0"
+    },
+    {
+      "id": "no_self_intersection",
+      "pass": true,
+      "measured": 0,
+      "required": "0 intersections",
+      "details": "adaptive arc flattening <=0.04 mm; 476 vertices"
+    },
+    {
+      "id": "corner_arcs",
+      "pass": true,
+      "measured": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "required": "four R3.00 mm arcs"
+    },
+    {
+      "id": "board_dxf_json_match",
+      "pass": true,
+      "measured": "0.000e+00 mm",
+      "required": "< 1e-6 mm"
+    },
+    {
+      "id": "npth_diameter_and_center",
+      "pass": true,
+      "measured": {
+        "diameter_mm": 3.2,
+        "center_error_mm": 0.0
+      },
+      "required": "D3.20 mm at (4.50,4.50)"
+    },
+    {
+      "id": "npth_fr4_edge",
+      "pass": true,
+      "measured": 2.9,
+      "required": ">= 2.90 mm"
+    },
+    {
+      "id": "npth_json_match",
+      "pass": true,
+      "measured": [
+        {
+          "type": "circle",
+          "center": [
+            4.5,
+            4.5
+          ],
+          "diameter": 3.2,
+          "radius": 1.6,
+          "plated": false
+        }
+      ],
+      "required": "same hole in JSON"
+    },
+    {
+      "id": "artwork_layers",
+      "pass": true,
+      "measured": [
+        "BOARD_OUTLINE_REF",
+        "ENIG_ACCENTS",
+        "NPTH_HOLES_REF",
+        "TOP_COPPER_DARKWAVE",
+        "TOP_SILK_MAINWAVE"
+      ],
+      "required": "three named layers plus board reference"
+    },
+    {
+      "id": "artwork_dxf_json_match",
+      "pass": true,
+      "measured": {
+        "max_delta_mm": 0.0,
+        "primitive_counts": {
+          "TOP_COPPER_DARKWAVE": 48,
+          "ENIG_ACCENTS": 4,
+          "TOP_SILK_MAINWAVE": 9
+        }
+      },
+      "required": "identical types/counts/coordinates; delta < 1e-6 mm"
+    },
+    {
+      "id": "copper_width",
+      "pass": true,
+      "measured": 0.2,
+      "required": ">= 0.20 mm"
+    },
+    {
+      "id": "copper_spacing",
+      "pass": true,
+      "measured": 0.337234,
+      "required": ">= 0.20 mm"
+    },
+    {
+      "id": "copper_board_edge",
+      "pass": true,
+      "measured": 2.16,
+      "required": ">= 0.50 mm"
+    },
+    {
+      "id": "copper_hole_keepout",
+      "pass": true,
+      "measured": 5.369698,
+      "required": ">= 2.60 mm from hole center"
+    },
+    {
+      "id": "silk_width",
+      "pass": true,
+      "measured": 0.18,
+      "required": ">= 0.15 mm"
+    },
+    {
+      "id": "silk_text_height",
+      "pass": true,
+      "measured": 1.0,
+      "required": ">= 1.00 mm"
+    },
+    {
+      "id": "silk_board_edge",
+      "pass": true,
+      "measured": 1.35,
+      "required": ">= 0.50 mm"
+    },
+    {
+      "id": "silk_hole_keepout",
+      "pass": true,
+      "measured": 6.600187,
+      "required": ">= 3.10 mm from hole center"
+    },
+    {
+      "id": "enig_accent_count",
+      "pass": true,
+      "measured": 4,
+      "required": "3–6 accents; default disabled"
+    },
+    {
+      "id": "artwork_metric_violations",
+      "pass": true,
+      "measured": [],
+      "required": "no zero-length or DFM violations"
+    },
+    {
+      "id": "mechanical_no_overlap",
+      "pass": true,
+      "measured": [],
+      "required": "0 overlapping envelopes"
+    },
+    {
+      "id": "mechanical_board_edge",
+      "pass": true,
+      "measured": 0.564841,
+      "required": ">= 0.50 mm for every envelope corner"
+    },
+    {
+      "id": "mechanical_hole_edge",
+      "pass": true,
+      "measured": 2.1,
+      "required": ">= 2.00 mm from NPTH edge"
+    },
+    {
+      "id": "preview_resolution",
+      "pass": true,
+      "measured": [
+        {
+          "path": "output\\previews\\front_hasl_green_preview.png",
+          "width_px": 2460,
+          "height_px": 1580,
+          "bytes": 152148
+        },
+        {
+          "path": "output\\previews\\front_enig_gold_preview.png",
+          "width_px": 2460,
+          "height_px": 1580,
+          "bytes": 149139
+        },
+        {
+          "path": "output\\previews\\mechanical_budget_preview.png",
+          "width_px": 2460,
+          "height_px": 1580,
+          "bytes": 139822
+        }
+      ],
+      "required": "all three previews >=1200 px wide"
+    },
+    {
+      "id": "melody_preview",
+      "pass": true,
+      "measured": {
+        "duration_s": 20.0,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 24000
+      },
+      "required": "20.000 s mono PCM16 at 24000 Hz"
+    }
+  ],
+  "notes": [
+    "Mechanical rectangles are conservative envelopes, not released CAD footprints.",
+    "BT1 envelope uses 23.5 mm length to include the 23.2 +/-0.3 mm drawing tolerance.",
+    "Final sound-port, battery insertion and original-footprint courtyard DRC remain Phase 4 gates."
+  ]
+}

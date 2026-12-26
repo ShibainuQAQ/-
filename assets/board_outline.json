@@ -1,0 +1,111 @@
+{
+  "schema": "morse-wave.board-outline.v1",
+  "units": "mm",
+  "coordinate_system": "origin lower-left; +X right; +Y up",
+  "width": 42.0,
+  "height": 24.0,
+  "corner_radius": 3.0,
+  "closed": true,
+  "outer_contour": [
+    {
+      "type": "line",
+      "start": [
+        3.0,
+        0.0
+      ],
+      "end": [
+        39.0,
+        0.0
+      ]
+    },
+    {
+      "type": "arc",
+      "center": [
+        39.0,
+        3.0
+      ],
+      "radius": 3.0,
+      "start_angle_deg": 270.0,
+      "end_angle_deg": 360.0
+    },
+    {
+      "type": "line",
+      "start": [
+        42.0,
+        3.0
+      ],
+      "end": [
+        42.0,
+        21.0
+      ]
+    },
+    {
+      "type": "arc",
+      "center": [
+        39.0,
+        21.0
+      ],
+      "radius": 3.0,
+      "start_angle_deg": 0.0,
+      "end_angle_deg": 90.0
+    },
+    {
+      "type": "line",
+      "start": [
+        39.0,
+        24.0
+      ],
+      "end": [
+        3.0,
+        24.0
+      ]
+    },
+    {
+      "type": "arc",
+      "center": [
+        3.0,
+        21.0
+      ],
+      "radius": 3.0,
+      "start_angle_deg": 90.0,
+      "end_angle_deg": 180.0
+    },
+    {
+      "type": "line",
+      "start": [
+        0.0,
+        21.0
+      ],
+      "end": [
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "type": "arc",
+      "center": [
+        3.0,
+        3.0
+      ],
+      "radius": 3.0,
+      "start_angle_deg": 180.0,
+      "end_angle_deg": 270.0
+    }
+  ],
+  "npth_holes": [
+    {
+      "type": "circle",
+      "center": [
+        4.5,
+        4.5
+      ],
+      "diameter": 3.2,
+      "radius": 1.6,
+      "plated": false
+    }
+  ],
+  "phase4_layer_map": {
+    "BOARD_OUTLINE": "board outline native lines/arcs",
+    "NPTH_HOLES": "non-plated through-hole circle"
+  }
+}

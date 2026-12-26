@@ -42,4 +42,6 @@ firmware/build/
 
 # Local datasheet/drawing scratch caches
 .phase1_work/
+.phase*_work/
+
 
