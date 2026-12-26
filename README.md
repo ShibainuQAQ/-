@@ -4,7 +4,7 @@
 
 > **NO BAT ON 3V3**。TP1 与电池正极直连，无防反充隔离。接 ST-Link 3.3 V 或台式电源前必须取下 CR1632。装回电池前断开所有外部供电并确认 VCC 已掉电。任何时候只用一路电源。
 
-**Gate G4 暂缓，禁止下单。** 测试盘移位尚未重建验证，网表差异仍待核清。现有 Gerber 和 PDF 仅供审查。下单前逐项完成 [QA 报告第 4 节清单](docs/qa_report.md)，复跑记录见第 8.1 节。固件仅通过主机验证，详见[阶段状态](docs/status.md)和[首板调试清单](docs/bringup_checklist.md)。
+**Gate G4 暂缓，禁止下单。** P0-01 CLOSED（测试盘至 BT1 卡扣轮廓中心线最小垂直净距 4.237 mm），P1-03 CLOSED（真实焊盘与布线 QA 通过）。P0-02 仍有 1 条 Import Changes，待 GUI 核对网表、规则及实物装配。现有 Gerber 和 PDF 仅供审查。下单前逐项完成 [QA 报告第 4 节清单](docs/qa_report.md)，复跑记录见第 8.1 节。固件仅通过主机验证，详见[阶段状态](docs/status.md)和[首板调试清单](docs/bringup_checklist.md)。
 
 ## 冻结规格与单板 BOM
 

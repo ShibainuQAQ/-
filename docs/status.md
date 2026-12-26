@@ -1,6 +1,6 @@
 # 摩斯声波 · 阶段与门禁状态
 
-2026-12-26 更新。**Gate G4 暂缓，禁止使用现有制造包下单。** 详见 [QA 报告第 4 节和第 8.1 节](qa_report.md)。
+2026-12-27 更新。**Gate G4 暂缓，禁止使用现有制造包下单。** 详见 [QA 报告第 4 节和第 8.1 节](qa_report.md)。
 
 | 阶段 | 状态 | 验收范围与待办 |
 |---|---|---|
@@ -10,7 +10,7 @@
 | Phase 3-A · G3-A | PASS | ERC 0 错误、0 悬空类警告，另有 68 条图框及网格警告 |
 | Phase 3-B · G3-B | PASS | 原理图审查 P0=0，允许进入 PCB 阶段 |
 | Phase 4-A | 初版已构建 | 初版飞线为 0，DRC 仍有 1 条网表错误 |
-| Phase 4-B · G4 | **HOLD（暂缓）** | P0-01 移盘脚本已就绪，CLI 因 `notLoaded` 未能重建。P0-02 待核查 `Import Changes`。P1-03 校验器已关闭（CLOSED），真实 PCB 待复验 |
+| Phase 4-B · G4 | **HOLD（暂缓）** | P0-01 CLOSED（测试盘至 BT1 卡扣轮廓中心线最小垂直净距 4.237 mm），P1-03 CLOSED（真实焊盘与布线 QA 通过）。P0-02 仍有 1 条 Import Changes，待 GUI 核对网表、规则及实物装配。 |
 | Phase 5 · 主机 | PASS | 静态检查 22/22，GCC 彩蛋开、关两种变体各 9/9 |
 | Phase 5 · 目标板 | 待验证 | 参考手册适配、目标镜像、烧录恢复及 Stop 电流实测尚未完成 |
 | Phase 6 | 文档完成 | [QA 报告](qa_report.md)、[最终 BOM](../output/bom_final_lcsc.csv)、[README](../README.md) 已整理，制造与烧录均未放行 |

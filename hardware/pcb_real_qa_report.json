@@ -1,23 +1,45 @@
 {
   "bottomPreview": {
-    "errors": [
-      "bottomPreview: missing/non-string base64"
-    ],
-    "pass": false
+    "bytes": 677196,
+    "errors": [],
+    "height": 1460,
+    "pass": true,
+    "savedTo": "D:\\dsh work\\摩斯声波\\output\\previews\\pcb_bottom_preview.png",
+    "sha256": "23b2d0bd801a88666de83e4e7c423eb3df4c9153fe02065b4667602cb02b2d33",
+    "width": 1881
   },
   "drc": {
     "errors": [
-      "detailed DRC is not an object"
+      "DRC state is failed, not passed",
+      "DRC totalCount=1, expected 0",
+      "DRC contains 1 violations"
     ],
-    "pass": false
+    "failedItems": 0,
+    "pass": false,
+    "state": "failed",
+    "totalCount": 1,
+    "violationCount": 1,
+    "violations": [
+      {
+        "errorType": "Netlist Error",
+        "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+        "globalIndex": "err6",
+        "layerIds": [],
+        "obj1": "",
+        "obj1Type": "Schematic Netlist",
+        "obj2Type": "PCB Netlist",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "ruleName": "Import Changes"
+      }
+    ]
   },
   "errors": [
-    "build did not complete: initialized ['PCB1 did not become ready: notLoaded']",
-    "runtime layout verification not passed",
-    "finalPads is not an array",
-    "routes skipped because final pads are invalid",
-    "unconnected ratlines: None",
-    "detailed DRC is not an object",
+    "DRC state is failed, not passed",
+    "DRC totalCount=1, expected 0",
+    "DRC contains 1 violations",
     "conservative DRC rules are not applied and readback-verified",
     "verified rule signalWidthMinimum is not 0.2mm",
     "verified rule signalClearanceMinimum is not 0.2mm",
@@ -27,62 +49,253 @@
     "verified rule boardCopperMinimum is not 0.3mm",
     "verified rule silkWidthMinimum is not 0.15mm",
     "GND thermal relief readback/four-spoke visual verification incomplete",
-    "GND pours missing fill or preserveSilos is not false",
-    "expected actual GND fills on Top and Bottom",
+    "BT1.2: thermal readback mismatch",
+    "BT1.2: four-spoke visual proof missing",
+    "C1.2: thermal readback mismatch",
+    "C1.2: four-spoke visual proof missing",
+    "C2.2: thermal readback mismatch",
+    "C2.2: four-spoke visual proof missing",
+    "D1.2: thermal readback mismatch",
+    "D1.2: four-spoke visual proof missing",
+    "SW1.3: thermal readback mismatch",
+    "SW1.3: four-spoke visual proof missing",
+    "SW1.4: thermal readback mismatch",
+    "SW1.4: four-spoke visual proof missing",
+    "U1.1: thermal readback mismatch",
+    "U1.1: four-spoke visual proof missing",
+    "TP2.1: thermal readback mismatch",
+    "TP2.1: four-spoke visual proof missing",
     "NPTH readback is not blank-net non-plated ROUND D3.2mm",
-    "NPTH Gerber/drill verification flag is not true",
-    "real artwork primitive counts/darkwave mask evidence mismatch",
-    "Gerber: missing/non-string base64",
-    "topPreview: missing/non-string base64",
-    "bottomPreview: missing/non-string base64",
-    "PDF: missing/non-string base64",
+    "10 GUI/release takeover items remain unresolved",
     "builder does not declare completed release gates"
   ],
   "gerber": {
-    "errors": [
-      "Gerber: missing/non-string base64"
+    "bytes": 43139,
+    "categories": {
+      "bottomCopper": [
+        "Gerber_BottomLayer.GBL"
+      ],
+      "bottomMask": [
+        "Gerber_BottomSolderMaskLayer.GBS"
+      ],
+      "bottomSilk": [
+        "Gerber_BottomSilkscreenLayer.GBO"
+      ],
+      "npthDrill": [
+        "Drill_NPTH_Through.DRL"
+      ],
+      "outline": [
+        "Gerber_BoardOutlineLayer.GKO"
+      ],
+      "pthDrill": [
+        "Drill_PTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL"
+      ],
+      "topCopper": [
+        "Gerber_TopLayer.GTL"
+      ],
+      "topMask": [
+        "Gerber_TopSolderMaskLayer.GTS"
+      ],
+      "topSilk": [
+        "Gerber_TopSilkscreenLayer.GTO"
+      ]
+    },
+    "errors": [],
+    "files": [
+      "Gerber_TopLayer.GTL",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_BottomPasteMaskLayer.GBP",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Drill_PTH_Through.DRL",
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "FlyingProbeTesting.json",
+      "PCB下单必读.txt"
     ],
-    "pass": false
+    "pass": true,
+    "savedTo": "D:\\dsh work\\摩斯声波\\output\\gerber\\morse-wave-mini-gerber.zip",
+    "sha256": "0da93f1e358675fb2bc8d78705cdcaaa64d7ba3b2d4f4241f17e5394c4fae78b"
   },
   "inputResult": "D:\\dsh work\\摩斯声波\\hardware\\pcb_build_result.json",
   "mode": "real_build_result_verification",
   "pads": {
-    "errors": [
-      "finalPads is not an array"
-    ],
-    "pass": false
+    "errors": [],
+    "padCount": 44,
+    "pass": true
   },
   "pass": false,
   "pdf": {
-    "errors": [
-      "PDF: missing/non-string base64"
-    ],
-    "pass": false
+    "bytes": 502546,
+    "errors": [],
+    "pass": true,
+    "savedTo": "D:\\dsh work\\摩斯声波\\output\\morse-wave-mini-pcb.pdf",
+    "sha256": "a2e1d9e6cc15b718ee188e5d51d7b65eb255b2f18685df643d3c8151c20c32e2"
   },
   "projectUuid": "870dbc7b710447098ba4cbff68b8d7ea",
   "routing": {
-    "errors": [
-      "routes skipped because final pads are invalid"
-    ],
-    "pass": false
+    "connectionCount": 22,
+    "errors": [],
+    "pass": true,
+    "segmentCount": 152
   },
   "schema": "morse-wave.pcb-real-qa-report.v1",
   "summary": {
-    "bottomPreviewPass": false,
+    "bottomPreviewPass": true,
     "drcPass": false,
-    "errorCount": 25,
-    "gerberPass": false,
-    "padsPass": false,
-    "pdfPass": false,
-    "routingPass": false,
-    "topPreviewPass": false,
-    "unresolvedGuiCount": 0
+    "errorCount": 31,
+    "gerberPass": true,
+    "padsPass": true,
+    "pdfPass": true,
+    "routingPass": true,
+    "topPreviewPass": true,
+    "unresolvedGuiCount": 10
   },
   "topPreview": {
-    "errors": [
-      "topPreview: missing/non-string base64"
-    ],
-    "pass": false
+    "bytes": 466027,
+    "errors": [],
+    "height": 1460,
+    "pass": true,
+    "savedTo": "D:\\dsh work\\摩斯声波\\output\\previews\\pcb_top_preview.png",
+    "sha256": "c69751bd09ab95872c763f295e4ffa36f48ded4e90d4a7f0e1f49e1b5e4ca933",
+    "width": 1881
   },
-  "unresolvedGuiTakeover": []
+  "unresolvedGuiTakeover": [
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          13.94968,
+          15.75054
+        ]
+      },
+      "id": "THERMAL_BT1.2",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          26.799539999999997,
+          3.6245799999999995
+        ]
+      },
+      "id": "THERMAL_C1.2",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          11.00074,
+          5.00126
+        ]
+      },
+      "id": "THERMAL_C2.2",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          36.34994,
+          5.82422
+        ]
+      },
+      "id": "THERMAL_D1.2",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          35.7505,
+          4.07416
+        ]
+      },
+      "id": "THERMAL_SW1.3",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          40.248839999999994,
+          4.07416
+        ]
+      },
+      "id": "THERMAL_SW1.4",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          28.32608,
+          7.27202
+        ]
+      },
+      "id": "THERMAL_U1.1",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Set GND thermal relief: 4 spokes, 0.25mm connection width, 0.25mm gap, 90 degrees; inspect filled result.",
+      "coordinatesMm": {
+        "center": [
+          17.09928,
+          1.99898
+        ]
+      },
+      "id": "THERMAL_TP2.1",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "In PCB1 Design Rules, set and read back: signal width/clearance >=0.20mm (0.25mm preferred), VCC/GND 0.40mm, via 0.60/0.30mm, copper-board >=0.30mm, silk >=0.15mm; rerun full DRC.",
+      "coordinatesMm": {
+        "board": [
+          0,
+          0,
+          42,
+          24
+        ]
+      },
+      "id": "DRC_RULES",
+      "status": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "action": "Verify battery insertion path, holder tolerance, buzzer sound port/metal-body keepouts and 1:1 Bottom assembly print.",
+      "coordinatesMm": {
+        "BT1": [
+          2.2,
+          8.2,
+          25.7,
+          23.3
+        ],
+        "BZ1": [
+          27.8,
+          10,
+          39.8,
+          22
+        ]
+      },
+      "id": "BATTERY_AND_BUZZER_MECHANICAL",
+      "status": "UNRESOLVED",
+      "verified": false
+    }
+  ]
 }
