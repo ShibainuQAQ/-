@@ -1,0 +1,255 @@
+{
+  "checks": {
+    "buzzer_silence_and_score_contracts": {
+      "detail": {
+        "missingTokens": []
+      },
+      "pass": true
+    },
+    "host_behavior_test_coverage": {
+      "detail": {
+        "missingTokens": []
+      },
+      "pass": true
+    },
+    "main_behavior_contracts": {
+      "detail": {
+        "missingTokens": []
+      },
+      "pass": true
+    },
+    "makefile_test_variants": {
+      "detail": {
+        "missingTokens": []
+      },
+      "pass": true
+    },
+    "mcu_identity": {
+      "detail": "PY32F002AF15P6TU/C5292059",
+      "pass": true
+    },
+    "melody_every_gate_valid": {
+      "detail": "all 36 gates are nonzero and no greater than their slots",
+      "pass": true
+    },
+    "melody_note_count_and_total": {
+      "detail": {
+        "notes": 36,
+        "totalMs": 20000
+      },
+      "pass": true
+    },
+    "memory_sizes": {
+      "detail": "20 KB Flash / 3 KB SRAM expressions / 24 MHz",
+      "pass": true
+    },
+    "morse_count_and_duration": {
+      "detail": {
+        "durationMs": 1330,
+        "pulses": 9
+      },
+      "pass": true
+    },
+    "no_explicit_swd_nrst_mutation_calls": {
+      "detail": {
+        "forbiddenCalls": [],
+        "note": "Target GPIO adapter must still be RM-reviewed."
+      },
+      "pass": true
+    },
+    "pin_BZ_A_matches_frozen_truth": {
+      "detail": {
+        "boardGpioPin": 0,
+        "boardPackagePin": 11,
+        "netlistFunction": "BZ_A",
+        "netlistPinName": "PA0"
+      },
+      "pass": true
+    },
+    "pin_BZ_B_MCU_matches_frozen_truth": {
+      "detail": {
+        "boardGpioPin": 1,
+        "boardPackagePin": 12,
+        "netlistFunction": "BZ_B_MCU",
+        "netlistPinName": "PA1"
+      },
+      "pass": true
+    },
+    "pin_KEY_matches_frozen_truth": {
+      "detail": {
+        "boardGpioPin": 2,
+        "boardPackagePin": 13,
+        "netlistFunction": "KEY",
+        "netlistPinName": "PA2"
+      },
+      "pass": true
+    },
+    "pin_LED_CTRL_matches_frozen_truth": {
+      "detail": {
+        "boardGpioPin": 3,
+        "boardPackagePin": 14,
+        "netlistFunction": "LED_CTRL",
+        "netlistPinName": "PA3"
+      },
+      "pass": true
+    },
+    "rm_fail_closed_contracts": {
+      "detail": {
+        "missingTokens": []
+      },
+      "pass": true
+    },
+    "single_melody_translation_unit": {
+      "detail": "buzzer_btl.c only",
+      "pass": true
+    },
+    "soft_pwm_and_egg_default": {
+      "detail": {
+        "dutyPct": 15,
+        "eggEnabled": 1
+      },
+      "pass": true
+    },
+    "swd_nrst_macros": {
+      "detail": "SWD Pin2/3 and NRST Pin10 protected",
+      "pass": true
+    },
+    "timer_4khz_exact": {
+      "detail": "PSC=0 ARR=5999 CCR=900 at 24 MHz/15%",
+      "pass": true
+    },
+    "timer_math_all_score_frequencies": {
+      "detail": [
+        {
+          "actualHz": 784,
+          "arr": 30611,
+          "ccr": 4592,
+          "errorPpm": 8.0,
+          "exactHz": 784.0062720501764,
+          "frequencyHz": 784,
+          "psc": 0
+        },
+        {
+          "actualHz": 879,
+          "arr": 27272,
+          "ccr": 4091,
+          "errorPpm": -10.0,
+          "exactHz": 879.9912000879991,
+          "frequencyHz": 880,
+          "psc": 0
+        },
+        {
+          "actualHz": 988,
+          "arr": 24290,
+          "ccr": 3644,
+          "errorPpm": 20.5,
+          "exactHz": 988.0202544152155,
+          "frequencyHz": 988,
+          "psc": 0
+        },
+        {
+          "actualHz": 1046,
+          "arr": 22922,
+          "ccr": 3438,
+          "errorPpm": -15.875,
+          "exactHz": 1046.9833791388562,
+          "frequencyHz": 1047,
+          "psc": 0
+        },
+        {
+          "actualHz": 1174,
+          "arr": 20425,
+          "ccr": 3064,
+          "errorPpm": -22.916,
+          "exactHz": 1174.9730735337316,
+          "frequencyHz": 1175,
+          "psc": 0
+        },
+        {
+          "actualHz": 1318,
+          "arr": 18195,
+          "ccr": 2729,
+          "errorPpm": -21.833,
+          "exactHz": 1318.9712024620796,
+          "frequencyHz": 1319,
+          "psc": 0
+        },
+        {
+          "actualHz": 1568,
+          "arr": 15305,
+          "ccr": 2296,
+          "errorPpm": 8.0,
+          "exactHz": 1568.012544100353,
+          "frequencyHz": 1568,
+          "psc": 0
+        },
+        {
+          "actualHz": 1760,
+          "arr": 13635,
+          "ccr": 2045,
+          "errorPpm": 26.667,
+          "exactHz": 1760.0469345849222,
+          "frequencyHz": 1760,
+          "psc": 0
+        },
+        {
+          "actualHz": 4000,
+          "arr": 5999,
+          "ccr": 900,
+          "errorPpm": 0.0,
+          "exactHz": 4000.0,
+          "frequencyHz": 4000,
+          "psc": 0
+        }
+      ],
+      "pass": true
+    },
+    "verified_af12": {
+      "detail": "PA0 TIM1_CH3=AF12; PA1 TIM1_CH4=AF12; datasheet pages 17/20",
+      "pass": true
+    },
+    "zero_dynamic_allocation": {
+      "detail": [],
+      "pass": true
+    }
+  },
+  "errors": [],
+  "hostCBuildAndBehavior": {
+    "compiler": "C:\\Users\\22431\\AppData\\Local\\Programs\\mingw64\\bin\\gcc.EXE",
+    "executed": true,
+    "pass": true,
+    "variants": [
+      {
+        "compileReturnCode": 0,
+        "compileStderr": "",
+        "compileStdout": "",
+        "pass": true,
+        "testReturnCode": 0,
+        "testStderr": "",
+        "testStdout": "PASS: timer_math\nPASS: short_press_rejected\nPASS: debounce_release_rejected\nPASS: 999ms_press_rejected\nPASS: 1000ms_press_accepted\nPASS: release_debounce\nPASS: score_validation_and_duration\nPASS: playback_events_and_safe_idle\nPASS: stop_mock_and_wake_edges\nHOST_TEST_SUMMARY: PASS (0 failure(s))\n",
+        "variant": "with_egg"
+      },
+      {
+        "compileReturnCode": 0,
+        "compileStderr": "",
+        "compileStdout": "",
+        "pass": true,
+        "testReturnCode": 0,
+        "testStderr": "",
+        "testStdout": "PASS: timer_math\nPASS: short_press_rejected\nPASS: debounce_release_rejected\nPASS: 999ms_press_rejected\nPASS: 1000ms_press_accepted\nPASS: release_debounce\nPASS: score_validation_and_duration\nPASS: playback_events_and_safe_idle\nPASS: stop_mock_and_wake_edges\nHOST_TEST_SUMMARY: PASS (0 failure(s))\n",
+        "variant": "no_egg"
+      }
+    ]
+  },
+  "pass": true,
+  "schema": "morse-wave.firmware-static-report.v1",
+  "status": "static_and_optional_host_only/not_target_hardware",
+  "targetStatus": {
+    "edaWindowTouched": false,
+    "hardwareDirectoryWritten": false,
+    "note": "Real-target HAL remains intentionally blocked pending py32_rm_overrides.h, official startup/linker/flash support and board tests.",
+    "realStopCurrentMeasured": false,
+    "rmVerified": false,
+    "targetImageProduced": false
+  }
+}
