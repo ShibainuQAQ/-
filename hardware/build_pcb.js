@@ -2604,6 +2604,7 @@
         const x = ix * GRID_MM;
         const p = {x, y};
         if (boardSdf(p) > -edgeM || Math.hypot(x - 4.5, y - 4.5) < npthM) continue;
+        if (x >= 10.6 && x <= 21.8 && y >= 0.9 && y <= 2.7) continue; // 72 BPM / MINI top silk
         // Keep vias outside component pad clearances and BT1/BZ1/U1 bodies
         let clear = true;
         for (const pad of pads) {
@@ -3025,6 +3026,11 @@
           state.modifiedTarget = true;
         }
       }
+      // Reimport the new schematic IDs instead of retaining orphaned test points.
+      const oldTpIds = (await eda.pcb_PrimitiveComponent.getAll())
+        .filter(c => TESTPOINTS.includes(c.getState_Designator()))
+        .map(c => c.getState_PrimitiveId());
+      if (oldTpIds.length && !(await eda.pcb_PrimitiveComponent.delete(oldTpIds))) fail('TP reset failed');
       const ownedPadIds = new Set();
       for (const comp of await eda.pcb_PrimitiveComponent.getAll()) {
         for (const pin of await comp.getAllPins()) ownedPadIds.add(pin.getState_PrimitiveId());

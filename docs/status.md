@@ -1,19 +1,19 @@
 # 摩斯声波 · 阶段与门禁状态
 
-2026-12-27 更新。**Gate G4 暂缓，禁止使用现有制造包下单。** 详见 [QA 报告第 4 节和第 8.1 节](qa_report.md)。
+2026-12-27 更新。**P0=0，DRC 0 Error (passed)，7 项自动真实 QA 全绿；有条件进入人工 GUI 3 分钟终检，终检完成前禁止下单。** 详见 [QA 报告第 4 节和第 8.2 节](qa_report.md)。
 
 | 阶段 | 状态 | 验收范围与待办 |
 |---|---|---|
 | Phase 0 · G0 | PASS | 工程初始化、通道检查与仓库绑定 |
 | Phase 1 · G1 | PASS | 架构、工艺目标和元件选型冻结 |
 | Phase 2 · G2 | PASS | 声波、板框与旋律校验 29/29 |
-| Phase 3-A · G3-A | PASS | ERC 0 错误、0 悬空类警告，另有 68 条图框及网格警告 |
+| Phase 3-A · G3-A | PASS | 实时网表 11 网络、43 个逻辑端点（含 11 NC）一致；ERC 0 Error、0 悬空类警告，另有 1 条 GND 网格警告 |
 | Phase 3-B · G3-B | PASS | 原理图审查 P0=0，允许进入 PCB 阶段 |
-| Phase 4-A | 初版已构建 | 初版飞线为 0，DRC 仍有 1 条网表错误 |
-| Phase 4-B · G4 | **HOLD（暂缓）** | P0-01 CLOSED（测试盘至 BT1 卡扣轮廓中心线最小垂直净距 4.237 mm），P1-03 CLOSED（真实焊盘与布线 QA 通过）。P0-02 仍有 1 条 Import Changes，待 GUI 核对网表、规则及实物装配。 |
+| Phase 4-A | 自动项 PASS | 160 段导线、16 个信号过孔＋5 个缝合孔，飞线 0；详细 DRC `state=passed / totalCount=0 / failedItems=0` |
+| Phase 4-B · G4 | **有条件进入人工终检** | **P0=0**；P0-01、P0-02、P1-03、P2-01、P2-02 已关闭；焊盘／布线／DRC／Gerber／Top 预览／Bottom 预览／PDF 共 7 项自动真实 QA 全绿。总 QA 仍为 `pass=false`（27 条错误记录、26 个 GUI／放行项未解决）；规则回读、8 盘热连接四辐条、极性、courtyard、3D／声孔／1:1 打印仍须人工终检。 |
 | Phase 5 · 主机 | PASS | 静态检查 22/22，GCC 彩蛋开、关两种变体各 9/9 |
 | Phase 5 · 目标板 | 待验证 | 参考手册适配、目标镜像、烧录恢复及 Stop 电流实测尚未完成 |
-| Phase 6 | 文档完成 | [QA 报告](qa_report.md)、[最终 BOM](../output/bom_final_lcsc.csv)、[README](../README.md) 已整理，制造与烧录均未放行 |
+| Phase 6 | 文档完成 | [QA 报告](qa_report.md)、[最终 BOM](../output/bom_final_lcsc.csv)、[README](../README.md) 已整理；自动证据齐全不等于制造、烧录或量产放行 |
 
 ## Phase 1 完成与独立 QA 验收摘要（2026-12-26）
 

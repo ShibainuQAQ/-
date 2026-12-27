@@ -421,10 +421,10 @@
       },
       "guard_precedes_open_import": {
         "detail": {
-          "empty": 84258,
-          "guard": 81343,
-          "import": 87899,
-          "open": 81703
+          "empty": 84354,
+          "guard": 81439,
+          "import": 88365,
+          "open": 81799
         },
         "pass": true
       },
