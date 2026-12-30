@@ -4,7 +4,7 @@
 
 > **NO BAT ON 3V3**。TP1 与电池正极直连，无防反充隔离。接 ST-Link 3.3 V 或台式电源前必须取下 CR1632。装回电池前断开所有外部供电并确认 VCC 已掉电。任何时候只用一路电源。
 
-**P0=0、P1=6、P2=1；DRC 0 Error（passed），飞线 0；7 项自动真实 QA 全绿，但总 QA 仍为 `pass=false`。** BT1 卡扣轮廓中心线至测试盘最高铜边的最小名义纵向间隔为 **4.237 mm**（不等于实体 3D 公差净距），双面 PCB 预览均为 **1881×1203**。当前仅有条件进入**下单前人工 GUI 3 分钟终检**，并非自动放行：仍须核对规则回读、8 个 GND 盘四辐条热连接、极性／安全丝印、courtyard、3D、声孔及 1:1 Bottom 打印；任何修改都须重跑 DRC／QA、重新导出并复核哈希。终检完成前禁止下单，现有 Gerber 和 PDF 仅供审查。详见 [QA 报告第 4 节清单及第 8.2 节终版复核](docs/qa_report.md)。固件仅通过主机验证，详见[阶段状态](docs/status.md)和[首板调试清单](docs/bringup_checklist.md)。
+**2026-12-30 skydive 缺陷修复完成（P0=0；规则已锁定回读；DRC 0 Error / passed，Netlist Error=0，飞线 0）。** 已修复 `Schematic1` 缺失的 32 条导线/标签与 11 个 NC（`mismatchCount=0`、`ERC Error=0`），锁定保守 DRC 规则（信号 `0.20/0.25 mm`、`VCC/GND` `0.40 mm`、过孔 `0.60/0.30 mm`、板边 `0.30 mm`、Track-Track `0.20 mm`、热焊盘 `4×90°/0.25 mm`），隐藏挤叠的 `TP1–TP5` 位号并将 `NO BAT ON 3V3` 移至 `(17.8, 5.30 mm)`、`3V3..RST` 移至 `(15.1..23.1, 3.60 mm)`。新版 Gerber ZIP/PDF/预览图已重新导出并更新哈希（旧哈希作废）。当前仍须人工 GUI 复核（确认导入无差异、丝印规则与 `R2` 位号边缘、8 盘四辐条特写、3D 模型遮挡及 1:1 Bottom 打印）；终检完成前禁止下单。详见 [QA 报告第 8.3 节](docs/qa_report.md)。固件仅通过主机验证，详见[阶段状态](docs/status.md)和[首板调试清单](docs/bringup_checklist.md)。
 
 ## 冻结规格与单板 BOM
 

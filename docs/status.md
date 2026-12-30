@@ -1,6 +1,6 @@
 # 摩斯声波 · 阶段与门禁状态
 
-2026-12-27 终版更新。**P0=0，DRC 0 Error（passed），7 项自动真实 QA 全绿；Gate G4 有条件进入人工 GUI 3 分钟终检，终检完成前禁止下单，且不构成首板硬件、烧录或量产放行。** 详见 [QA 报告第 4 节和第 8.2 节](qa_report.md)。
+2026-12-30 skydive 缺陷修复更新。**已闭环 P0（`Schematic1`↔`PCB1` 网表不一致，`Netlist Error=0`）、锁定并回读保守 DRC 规则（`state=passed / totalCount=0 / failedItems=0`），并修复 `TP1–TP5` 位号挤叠与 `NO BAT ON 3V3` 位置；新版 Gerber/PDF/预览图已重导出。** 仍须人工在 GUI 复核并完成 8 盘热连接特写、丝印规则/3D/1:1 Bottom 打印终检，终检完成前禁止下单。详见 [QA 报告第 8.3 节](qa_report.md)。
 
 | 阶段 | 状态 | 验收范围与待办 |
 |---|---|---|

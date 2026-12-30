@@ -283,4 +283,50 @@ X4.5Y4.5
    - PDF：`352e2708f0865c46ab3213ba81c58e3b46ac4aa6328d5b9d98f79a0955787635`
    - Top PNG：`c8a3d23aaf6060f5ebc606bec6c0eeff0765c804c036bfa45d31ef0c91112d98`
    - Bottom PNG：`c96d58de48302a49974105e7c1be64f0f78b4e67ac3feb1af3c3e64cea264d4e`
-8. **剩余项与 Gate G4**：最新计数 **P0=0、P1=6、P2=1**。完成 §4.1 的规则表、8 盘热连接和 3D／声孔／1:1 打印三项人工终检后，方可由人决定是否首板打样；终检未完成前禁止下单。任何设计改动均要求重新导出和复核哈希；首板硬件、固件、声学、机械实测及量产放行不因 P0 清零而自动通过。
+8. **剩余项与 Gate G4**：历史版本记录见上；2026-12-30 针对 skydive 目检发现的 P0/P1 缺陷已完成修复并重新导出，详见 **§8.3**。
+
+### 8.3 2026-12-30 skydive 目检退回修复与重导出记录
+
+依据用户提供的 skydive 只读目检报告（27 项清单），通过 `lceda-pro` CLI（`4.1.126.e878aa07`，`ONLINE` 模式）对云端工程 `morse-wave-mini`（`870dbc7b710447098ba4cbff68b8d7ea`）完成修复并保存（`saveRes=true`）；CLI 临时会话 `423582fa-03f3-4b99-a2cf-58e81fc66918` 已 `--destroy` 关闭。
+
+1. **P0（#01 网表不一致）已修复**：
+   - 根因确认：`Schematic1` / `P1`（`74d0e5e4acaaa77b`）内虽保留全部 14 颗器件（`gge1..gge9, gge16..gge20`），但**实测导线数为 `0`、网络标签数为 `0`**，全部引脚 `"net": ""`，导致 `PCB1` GUI DRC 报 `Import Changes / Netlist Error: 1` 且预览试图将 `BT1.1/BT1.2` 清空为 `-`。
+   - 修复：保留全部 14 颗器件原 `Unique ID` 不动，按 `SPEC.networks` 重新写入 **32 条正交引线（`LEAD_LENGTH=15`）+ 32 个网络标签 + 11 个 NC 标记**，执行 `waitForPersistReady`、`waitForAllDocsConsistent` 与 `sch_Document.save()`。
+   - 实证：原理图网表 `connectedPinCount=32`、**`mismatchCount=0`**（`BT1.1=VCC`、`BT1.2=GND` 等全量匹配）；`sch_Drc.check(true, false, true)` 为 **0 Error**（仅 1 条 `GND` `NETOBJECTONGRID` 警告）；`PCB1` 的 `checkDetailed` 中 **`Netlist Error=0`**。
+   - 注：新导出的 `schematic_preview.png`（`2400×1711`）电气连接 100% 正确，个别短引线网络标签文字在图纸上略有视觉贴近（不影响网表与制造）。
+
+2. **P1（#02–05）保守 DRC 规则已锁定并回读**：
+   - 通过 `overwriteCurrentRuleConfiguration` 与 `overwriteNetRules` 写入并回读确认（`owCfgOk=true`、`owNetOk=true`）：
+     - `Physics.Track.copperThickness1oz`：`minValue = 0.20 mm`、`defaultValue = 0.25 mm`、`maxValue = 2.54 mm`
+     - `Physics.Track.power040`（绑定 `VCC`、`GND`）：`minValue = 0.40 mm`、`defaultValue = 0.40 mm`、`maxValue = 2.54 mm`
+     - `Physics.Via Size`：`viaOuterdiameterMin = Default = 0.60 mm`、`viaInnerdiameterMin = Default = 0.30 mm`
+     - `Spacing.Safe Spacing`（1oz）：`Board Outline` 行 `0.30 mm`、`Copper/Plane Zone` 行 `0.254 mm`、其余 `Track/Pad/TP/Via/Fill` `>= 0.20 mm`；`Track-Track` 先试 `0.25 mm` 触发 10 条 `U1` 扇出违例（`minDistance = 0.200 mm`），按计划回调为 **`0.20 mm`**
+     - `Plane.Copper Zone`（单层/多层焊盘热连接）：`connectMode = 0`、`lineClearance = 0.25 mm`、`lineWidth = 0.25 mm`、`lineAngle = 90`
+   - 锁定后重跑 `eda.pcb_Drc.checkDetailed({ includeGroups: true })`：**`state: "passed"`、`totalCount: 0`、`failedItems: 0`**（8 个分组全部 `0`）。
+   - **仍待人工核验（#07）**：`Silkscreen Analysis`（丝印线宽/压盘/压孔）在规则 JSON 中仍为空数组，须在 GUI 中确认启用状态与无违规。
+
+3. **P1（#19）Bottom 丝印挤叠与警示文字位置已修复**：
+   - 隐藏 `TP1–TP5` 默认挤叠的 `Designator` 属性（`valueVisible=false`）。
+   - 将竖排 SWD 标签（`3V3 / GND / DIO / CLK / RST`）调整至 `x = 15.1..23.1 mm, y = 3.60 mm, h = 0.75 mm, w = 0.15 mm, rot = 90`。
+   - 将 `NO BAT ON 3V3` 调整至 `x = 17.8 mm, y = 5.30 mm, h = 0.80 mm, w = 0.15 mm`（位于 `BT1` 卡扣 `y=6.987 mm` 下方且避开 SWD 标签）。
+   - 同步微调位号避免贴边：`C1` -> `(25.1, 1.85 mm)`、`R2` -> `(25.1, 6.55 mm)`、`BT1` -> `(6.2, 6.90 mm)`（均 `h = 0.85 mm, w = 0.15 mm`）。
+   - 已核对全部 Bottom 丝印文本与器件位号 `mirror` 属性均为 `false`（JLCEDA Pro 第 4 层背面正读一致）。目检新版 `pcb_bottom_preview.png` 可辨 `TP` 标签与警示语分离清晰，`R2` 位号在 2D 缩略图中贴近焊盘上沿，建议 GUI 终检时复核。
+
+4. **2026-12-30 最新重导出生产包与 SHA-256（取代 §8.2 旧哈希）**：
+   - `output/gerber/morse-wave-mini-gerber.zip`：**39,798 字节**，15 文件，`testzip=None`；NPTH 含 `NON_PLATED`、`T01C3.20000`、`X4.5Y4.5`；两份 PTH 去重同组 **21** 孔；GTS `D03=1 / D01=0`；`GBO=20,246 字节`
+     - SHA-256：`7e86c64d9b00fa794789674b1a3a3c81cc9942f2c87c5fac2ddaab0a9774aeca`
+   - `output/morse-wave-mini-pcb.pdf`：**497,052 字节**（`%PDF-1.4`，EOF 正常）
+     - SHA-256：`8f322df95008631ae8f4c438864f818e655b64c1ddd7d6a776ab74083e6cac12`
+   - `output/previews/pcb_top_preview.png`：**155,658 字节**，`924×762`
+     - SHA-256：`b233e37afdc81292ac12110841160860fd6b8fd02a4361bf0668f97124a7b1c6`
+   - `output/previews/pcb_bottom_preview.png`：**235,228 字节**，`924×762`
+     - SHA-256：`61d001b68629e98375c9c7a2cb100b0b58efd06f02db242f361a9a2d76532925`
+   - `output/previews/schematic_preview.png`：**427,756 字节**，`2400×1711`
+     - SHA-256：`8682e2ffc430420247a5df7ab2016183be243f82baef9c223fc2c49c4753ec60`
+
+5. **仍未闭环项（禁止跳过）**：
+   - 重新在桌面端/skydive 复核：确认 GUI「导入变更 / DRC」中 `Netlist Error=0` 且 `BT1.1=VCC / BT1.2=GND` 无清除提示；确认 `Silkscreen Analysis`（#07）与 `R2` 位号是否压焊盘；
+   - 8 个 GND 焊盘四辐条热连接单层特写目检（#08–15）；
+   - `BT1 +/-`、`U1 Pin 1`、`D1 A/K` 单层放大及 `JLCJLCJLCJLC` 边缘复核（#16–18、#20）；
+   - 3D 视图复核 `BT1` 实体卡扣与 `NO BAT ON 3V3` 遮挡、`BZ1` 侧声孔、Courtyard、NPTH 钥匙环防短路与 1:1 Bottom 打印（#21–24）；
+   - 顶层阻焊 Gerber 48 根暗纹核对、当月免费打板券规则与人工下单、PY32 目标固件编译/烧录及首板实测。
